@@ -9,15 +9,15 @@
 @sourceFormat=Texts adapted from the Comprehensive Aramaic Lexicon (CAL) electronic texts, with modifications, emendations and cross-references to the underlying critical editions and primary manuscript witnesses. Data is first serialized into PostgreSQL, then XML, and finally Text Fabric.
 @valueType=str
 @version=0.1
-@xmlVersion=2026-11-23
+@xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-24T10:53:19+00:00Z
+@dateWritten=2026-11-25T16:08:50+00:00Z
 
-1-640353	word
-640354-640438	book
-640439-641648	chapter
-641649-648706	lexeme
-648707-721588	segment
-721589-721635	text
-721636-747729	verse
-747730-1221168	word_group
+1-506124	word
+506125-506204	book
+506205-507224	chapter
+507225-514281	lexeme
+514282-577397	segment
+577398-577443	text
+577444-597709	verse
+597710-972210	word_group

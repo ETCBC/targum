@@ -4,29 +4,20 @@
 
 This repository contains [Text-Fabric](https://annotation.github.io/text-fabric/tf/) representations of Jewish Aramaic translations of the Hebrew Bible, known collectively as Targums or Targummim (sing. 'Targum'). The datasets contain linguistic annotations in accordance with other Text-Fabric datasets such as the [BHSA](https://github.com/ETCBC/bhsa) as maintained by the [Eep Talstra Centre for Bible and Computer](https://etcbc.nl/), as well as the [Samaritan Pentateuch](https://github.com/DT-UCPH/sp) and [Peshitta](https://github.com/etcbc/syriac) as  maintained by the [CACCT project](https://github.com/CACCHT).
 
-PostgreSQL and XML datasets are included as well, in addition to Extract-Transform-Load (ETL) pipelines to convert from SQL to XML to Text-Fabric.
+The data is also provided in XML and SQL format for those who want to look at intermediate representations, in addition to Extract-Transform-Load (ETL) pipelines to convert from SQL to XML to Text-Fabric.
 
 ---
 ## Quickstart
 
-This data is best processed using [Context-Fabric](https://github.com/Context-Fabric/context-fabric). The [Text-Fabric](https://github.com/annotation/text-fabric) API is used throughout; for those unfamiliar with the Text Fabric API, we recommend the [start](https://nbviewer.jupyter.org/github/etcbc/bhsa/blob/master/tutorial/start.ipynb) and [search](https://nbviewer.jupyter.org/github/etcbc/bhsa/blob/master/tutorial/search.ipynb) tutorials, both of which use the BHSA database of the Hebrew Bible. The data is also provided in XML and SQL format for those who want to look at intermediate representations.
+This data is best processed using [Context-Fabric](https://github.com/Context-Fabric/context-fabric). The [Text-Fabric](https://github.com/annotation/text-fabric) API is used throughout; for those unfamiliar with the Text Fabric API, we recommend the [start](https://nbviewer.jupyter.org/github/etcbc/bhsa/blob/master/tutorial/start.ipynb) and [search](https://nbviewer.jupyter.org/github/etcbc/bhsa/blob/master/tutorial/search.ipynb) tutorials, both of which use the BHSA database of the Hebrew Bible.
 
-Dependencies can be found in the Pipfile and can be installed using `pipenv`:
-
-``` python
-cd path/to/this/directory
-pipx install pipenv
-pipenv shell
-pipenv install
-```
-
-Once the dependencies are installed within your pipenv environment, the easiest way to start querying the Targum data is via Jupyter notebook. [quickstart.ipynb](programs/quickstart.ipynb) is a guided tour of the corpus: it loads the dataset, lists what the dataset contains, reads a verse across different manuscripts, compares the same verse across the witnesses, and runs a series of searches.
+The easiest way to start querying the Targum data is via Jupyter notebook. [quickstart.ipynb](programs/quickstart.ipynb) provides a step-by-step entry point to evaluating the corpora in a typical research workflow.
 
 ---
 
 ## Texts
 
-The following Targummim are included:
+Texts are adapted from the Comprehensive Aramaic Lexicon (CAL) electronic versions, with modifications, emendations and cross-references to the underlying critical editions and primary manuscript witnesses. The following Targummim are included:
 
 * **Pseudo-Jonathan:** British Library Add. Ms. 27031 (Clark, 1984)
 * **Fragment Targums** (Klein, 1980):
@@ -37,11 +28,10 @@ The following Targummim are included:
 * **Neofiti:** MS Neofiti, no. 1 ([Vatlib Digital View](https://digi.vatlib.it/view/MSS_Neofiti.1))
 * **Onqelos:** (Bar Ilan text, based off of mss from Sperber 1959)
 
-The texts of Pseudo-Jonathan, Fragment Targums, and Cairo Genizah Fragments include a small number of variant readings. 
-The texts of Neofiti and Onqelos contains thousands of variant readings and emendations. To retain this scribal and editorial layer as first order data, two views of Neofiti are provided:
 
-  - A 'full text' view that includes the base text alongside those short variant readings inserted in the manuscript interlinearly and in marginalia. Long form marginalia are included as well; and 
-  - A 'base raw' view that excludes variants and other editorial emendations.
+The texts of Pseudo-Jonathan, Fragment Targums, and Cairo Genizah Fragments include a small number of variant readings. 
+The texts of Neofiti and Onqelos contains thousands of variant readings and emendations. To retain this scribal and editorial layer as first order data, all texts are provided as 'full text' views which includes the base text alongside those short variant readings inserted in the manuscript interlinearly and in marginalia. Long form marginalia are included as well. 
+See the [quickstart](./programs/quickstart.ipynb) guide for more information, in particular Sections 7 and 8.
 
 ---
 
@@ -118,3 +108,6 @@ Consonantal texts use Aramaic square script, and vocalization of Targummim use t
 More details on the data model can be found in the forthcoming article:
 
 > "Graph Datasets of the Jewish Aramaic Pentateuch"
+
+For more details on Context Fabric, see
+> Kingham, Cody. "Carrying Text-Fabric Forward: Context-Fabric and the Scalable Corpus Ecosystem." January 2026.

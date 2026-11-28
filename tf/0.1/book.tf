@@ -10,11 +10,11 @@
 @sourceFormat=Texts adapted from the Comprehensive Aramaic Lexicon (CAL) electronic texts, with modifications, emendations and cross-references to the underlying critical editions and primary manuscript witnesses. Data is first serialized into PostgreSQL, then XML, and finally Text Fabric.
 @valueType=str
 @version=0.1
-@xmlVersion=2026-11-23
+@xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-24T10:53:14+00:00Z
+@dateWritten=2026-11-25T16:08:46+00:00Z
 
-640354	Genesis
+506125	Genesis
 Exodus
 Leviticus
 Numbers
@@ -84,11 +84,6 @@ Genesis
 Exodus
 Numbers
 Genesis
-Genesis
-Exodus
-Leviticus
-Numbers
-Deuteronomy
 Genesis
 Exodus
 Leviticus

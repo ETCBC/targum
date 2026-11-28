@@ -16,7 +16,7 @@
 @structureFeatures=text,book,chapter,verse
 @structureTypes=text,book,chapter,verse
 @version=0.1
-@xmlVersion=2026-11-23
+@xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-24T10:53:25+00:00Z
+@dateWritten=2026-11-25T16:08:54+00:00Z
 

@@ -326,20 +326,6 @@ if __name__ == "__main__":
         )
         tf_pipeline.from_view("cairo_genizah_tf")
 
-    neofiti_base_raw_id = [
-        (1, 1524),
-        (1525, 2737),
-        (2738, 3596),
-        (3597, 4884),
-        (4885, 5843),
-    ]
-    for start_id, end_id in neofiti_base_raw_id:
-        print(f"\n--- Processing range: {start_id} to {end_id} ---")
-        tf_pipeline = TFPipeline(
-            range_start=start_id, range_end=end_id, file_suffix="_BASE_RAW"
-        )
-        tf_pipeline.from_view("neofiti_base_raw_tf")
-
     neofiti_full_ids = [
         (12248, 13771),
         (13772, 14984),
