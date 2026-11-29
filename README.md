@@ -2,7 +2,7 @@
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24637153.svg)](https://doi.org/10.5281/zenodo.24637153) [![License: CC BY-NC 4.0](https://img.shields.io/badge/license-CC_BY--NC_4.0-red)](https://creativecommons.org/licenses/by-nc/4.0/deed.en)
 
 This repository contains [Text-Fabric](https://annotation.github.io/text-fabric/tf/) representations of Jewish Aramaic
-translations of the Hebrew Bible, known collectively as Targums or Targummim (sing. 'Targum'). The datasets contain
+translations of the Hebrew Bible, known collectively as Targums or Targumim (sing. 'Targum'). The datasets contain
 linguistic annotations in accordance with other Text-Fabric datasets such as the [BHSA](https://github.com/ETCBC/bhsa)
 as maintained by the [Eep Talstra Centre for Bible and Computer](https://etcbc.nl/), as well as
 the [Samaritan Pentateuch](https://github.com/DT-UCPH/sp) and [Peshitta](https://github.com/etcbc/syriac) as maintained
@@ -22,7 +22,7 @@ The easiest way to start querying the Targum data is via Jupyter notebook. [quic
 
 ## Texts
 
-The following Targummim are included:
+The following Targumim are included:
 
 * **Pseudo-Jonathan:** British Library Add. Ms. 27031 (Clark, 1984)
 * **Fragment Targums** (Klein, 1980):
@@ -48,7 +48,7 @@ All text features are based on the ETCBC conventions. Feature naming adheres mor
 the [ETCBC Syriac corpus](https://github.com/ETCBC/syriac) than the [BHSA](https://github.com/ETCBC/bhsa/) conventions
 to support interoperability between Aramaic corpora.
 
-Consonantal texts use Aramaic square script, and vocalization of Targummim uses the Tiberian vowel system.
+Consonantal texts use Aramaic square script, and vocalization of Targumim uses the Tiberian vowel system.
 
 
 ### Node Hierarchy
