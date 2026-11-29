@@ -1,7 +1,7 @@
 @node
 @compiler=S.P. Swire
 @converters=S.P. Swire
-@description=one-based character offset of the last character of a word or of a segment within `line`, so that `substr(line, start_idx, end_idx - start_idx + 1)` returns the word's own `voc` or the segment's own `segment`
+@description=one-based character offset of the last character of a word or of a segment within `line`,
 @institute=ETCBC (Eep Talstra Centre for Bible and Computer)
 @license=Attribution-NonCommercial 4.0 International
 @licenseUrl=https://creativecommons.org/licenses/by-nc/4.0/deed.en
@@ -12,7 +12,7 @@
 @version=0.1
 @xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-25T16:08:47+00:00Z
+@dateWritten=2026-11-29T02:18:22+00:00Z
 
 2
 8

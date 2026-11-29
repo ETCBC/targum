@@ -1,7 +1,7 @@
 @node
 @compiler=S.P. Swire
 @converters=S.P. Swire
-@description=`lex` with the disambiguation material removed, so that two homographs of one part of speech share a value. The companion to `lex` that the BHSA also publishes, and the value to group by when counting vocabulary
+@description=`lex` with the disambiguation material removed, so that two homographs of one part of speech share a value.
 @institute=ETCBC (Eep Talstra Centre for Bible and Computer)
 @license=Attribution-NonCommercial 4.0 International
 @licenseUrl=https://creativecommons.org/licenses/by-nc/4.0/deed.en
@@ -12,7 +12,7 @@
 @version=0.1
 @xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-25T16:08:49+00:00Z
+@dateWritten=2026-11-29T02:18:24+00:00Z
 
 MN
 >WL

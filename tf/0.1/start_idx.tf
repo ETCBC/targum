@@ -1,7 +1,7 @@
 @node
 @compiler=S.P. Swire
 @converters=S.P. Swire
-@description=one-based character offset of the first character of a word or of a segment within `line`, the ETCBC transliteration of the verse that contains it; a segment's offsets are the minimum and the maximum of the offsets of the words it holds, and both tiers leave them absent where the word carries no surface form or where the word tier and `line` diverge. A reading transcribed on a line of its own, marginal or a whole-verse variant, is not part of `line`. Its words carry no offsets, and the offsets of its segment locate instead the words of `line` that the reading annotates, absent where those words could not be identified
+@description=one-based character offset of the first character of a word or of a segment within `line`, the ETCBC transliteration of the verse that contains it.
 @institute=ETCBC (Eep Talstra Centre for Bible and Computer)
 @license=Attribution-NonCommercial 4.0 International
 @licenseUrl=https://creativecommons.org/licenses/by-nc/4.0/deed.en
@@ -12,7 +12,7 @@
 @version=0.1
 @xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-25T16:08:51+00:00Z
+@dateWritten=2026-11-29T02:18:26+00:00Z
 
 1
 4

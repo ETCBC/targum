@@ -12,7 +12,7 @@
 @version=0.1
 @xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-25T16:08:47+00:00Z
+@dateWritten=2026-11-29T02:18:21+00:00Z
 
 from | partitive, from | indicating the agent of a passive, from | indicating the cause, from | comparative, from | other verbal complements, from | direction, from | origin, from | as the first element of compound adverbs of manner, from | as an emphasizing first element of compound prepositions, from
 beginning, distant past, first condition | original condition, distant past, first condition | at first, distant past, first condition

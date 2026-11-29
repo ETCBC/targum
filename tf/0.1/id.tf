@@ -1,7 +1,7 @@
 @node
 @compiler=S.P. Swire
 @converters=S.P. Swire
-@description=xml id, associated to primary key in other data stores (SQL). A negative word_group id marks a word group no lexical analysis stands behind -- a word CAL never analysed, whose words carry source none -- and is minus the id of the space-delimited unit of the line it is
+@description=xml id, associated to primary key in other data stores (SQL). A negative word_group id marks a word group no lexical analysis stands behind
 @institute=ETCBC (Eep Talstra Centre for Bible and Computer)
 @license=Attribution-NonCommercial 4.0 International
 @licenseUrl=https://creativecommons.org/licenses/by-nc/4.0/deed.en
@@ -12,7 +12,7 @@
 @version=0.1
 @xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-25T16:08:49+00:00Z
+@dateWritten=2026-11-29T02:18:23+00:00Z
 
 506125	1
 2

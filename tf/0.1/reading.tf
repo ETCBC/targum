@@ -1,7 +1,7 @@
 @node
 @compiler=S.P. Swire
 @converters=S.P. Swire
-@description=which reading of a word group this is; readings competing for one position of the line share a rank and differ here, 0 being the one the edition prints. Value 0 is the "original" reading the first scribe wrote in the manuscript, and 1, 2, 3 are the scribal or editorial emendation candidates. Every rank that has any reading has a reading 0. Almost all of them come from one editorial marker, and are defined by segment types such as 'variant,'interlinear,'addition' etc. This distribution is a property of the view type.
+@description=which reading of a word group this is; readings competing for one position of the line share a rank and differ here, 0 being the one the edition prints and 1, 2, 3 are the scribal or editorial emendation candidates. Every rank that has any reading has a reading 0.
 @institute=ETCBC (Eep Talstra Centre for Bible and Computer)
 @license=Attribution-NonCommercial 4.0 International
 @licenseUrl=https://creativecommons.org/licenses/by-nc/4.0/deed.en
@@ -12,7 +12,7 @@
 @version=0.1
 @xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-25T16:08:50+00:00Z
+@dateWritten=2026-11-29T02:18:25+00:00Z
 
 597710	0
 0

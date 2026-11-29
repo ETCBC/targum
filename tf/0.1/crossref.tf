@@ -2,7 +2,7 @@
 @edgeValues
 @compiler=S.P. Swire
 @converters=S.P. Swire
-@description=Parallel witnesses. An edge between two `verse` nodes that carry the same canonical `(book, chapter, verse)` address. A label of `witness` means that two manuscripts translate this verse, which is a parallel. A label of `same_witness` means one manuscript under one filter holding more than one verse record at this address
+@description=Parallel witnesses. An edge between two `verse` nodes that carry the same canonical `(book, chapter, verse)` address.
 @institute=ETCBC (Eep Talstra Centre for Bible and Computer)
 @license=Attribution-NonCommercial 4.0 International
 @licenseUrl=https://creativecommons.org/licenses/by-nc/4.0/deed.en
@@ -13,7 +13,7 @@
 @version=0.1
 @xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-25T16:08:52+00:00Z
+@dateWritten=2026-11-29T02:18:28+00:00Z
 
 577444	583275,583873,586014,591858	witness
 583276,583874,586015,591859	witness

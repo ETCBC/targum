@@ -1,7 +1,7 @@
 @node
 @compiler=S.P. Swire
 @converters=S.P. Swire
-@description=whether the orthography writes this morpheme at all. `written` is the ordinary case. `zero` is a morpheme CAL's decomposition names and the manuscript does not spell: Aramaic is agglutinative, so `w mn kl` surfaces as `wkl` -- three morphemes over two written runs, and the `mn` has no letters of its own. 4,862 of the published words are `zero`. It is the feature that disambiguates a missing `start_idx`, which otherwise means either "this morpheme is not written", which is the model working correctly, or "the word tier and `line` diverged earlier in this verse", which is a defect. A `zero` word never carries an offset and never carries a surface form; a `written` word with no offset is the residue, and `data/exclusions/` counts it.
+@description=whether the orthography writes this morpheme at all. `written` is the ordinary case. `zero` is a morpheme CAL's decomposition names and the manuscript does not spell: Aramaic is agglutinative.
 @institute=ETCBC (Eep Talstra Centre for Bible and Computer)
 @license=Attribution-NonCommercial 4.0 International
 @licenseUrl=https://creativecommons.org/licenses/by-nc/4.0/deed.en
@@ -12,7 +12,7 @@
 @version=0.1
 @xmlVersion=2026-11-25
 @writtenBy=Text-Fabric
-@dateWritten=2026-11-25T16:08:50+00:00Z
+@dateWritten=2026-11-29T02:18:25+00:00Z
 
 written
 written
