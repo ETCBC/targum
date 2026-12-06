@@ -24,15 +24,15 @@ The easiest way to start querying the Targum data is via Jupyter notebook. [quic
 
 The following Targumim are included:
 
-* **Pseudo-Jonathan:** British Library Add. Ms. 27031 (Clark, 1984)
+* **Pseudo-Jonathan:** British Library Add. Ms. 27031 (Clarke, 1984)
 * **Fragment Targums** (Klein, 1980):
     - **Fragment P:** Paris, ms. hebr. 110
     - **Fragment V:** Biblioteca Apostolica, Vatican, Ebr. 440
     - **Fragment N:** Nürnberg Stadtbibliothek, Solg. 2,2
-* **Cairo Genizah Targum Fragments** (Klein, 1992): A, AA, B, BB, Br, C, CC, D, DD, E, EE, F, F2, FF, G, GG, H, HH, I,
+* **Cairo Genizah Targum Fragments** (Klein, 1986): A, AA, B, BB, Br, C, CC, D, DD, E, EE, F, F2, FF, G, GG, H, HH, I,
   J, JJ, K, KK, LL, M, MM, NN, PP, Q, R, RR, S, T, U, W, X, Y, Z
 * **Neofiti:** MS Neofiti, no. 1 ([Vatlib Digital View](https://digi.vatlib.it/view/MSS_Neofiti.1))
-* **Onqelos:** Bar Ilan text, based off of mss from Sperber 1959)
+* **Onqelos:** (Cohen 1992, with variants from Sperber 1959)
 
 The texts of Pseudo-Jonathan, Fragment Targums, and Cairo Genizah Fragments include a small number of variant readings. 
 The texts of Neofiti and Onqelos contains thousands of variant readings and emendations. To retain this scribal and editorial layer as first order data, all texts are provided as 'full text' views which includes the base text alongside those short variant readings inserted in the manuscript interlinearly and in marginalia. Long form marginalia are included as well. 
