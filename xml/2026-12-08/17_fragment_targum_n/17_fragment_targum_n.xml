@@ -1,0 +1,47 @@
+<?xml version="1.0" ?>
+<text text="fragment_targum_n" manuscript="fragment_targum_n" view="diplomatic">
+    <book book="Genesis" id="1">
+        <chapter chapter="31">
+            <verse verse="22" line="WHWH KD &gt;JTKNJCW R&lt;JJ&gt; B&lt;JJN LMJCTN &lt;N&gt; WL&gt; HWW JKLJN W&gt;MTJNW TRJN WTLT&gt; JWMJN DJLM&gt; TVJP BJR&gt; WL&gt; VPT WBKN &gt;TNW LLBN BJWM&gt; TLJT&gt;H &gt;RWM &lt;RQ J&lt;QB" line_utf8="והוה כד איתכנישׁו רעייא בעיין למישׁתן ענא ולא הוו יכלין ואמתינו תרין ותלתא יומין דילמא תטיף בירא ולא טפת ובכן אתנו ללבן ביומא תליתאה ארום ערק יעקב">
+                <segment id="912287" start_idx="1" end_idx="144" type="unmarked_text" rank="1" segment="WHWH KD &gt;JTKNJCW R&lt;JJ&gt; B&lt;JJN LMJCTN &lt;N&gt; WL&gt; HWW JKLJN W&gt;MTJNW TRJN WTLT&gt; JWMJN DJLM&gt; TVJP BJR&gt; WL&gt; VPT WBKN &gt;TNW LLBN BJWM&gt; TLJT&gt;H &gt;RWM &lt;RQ J&lt;QB" segment_utf8="והוה כד איתכנישׁו רעייא בעיין למישׁתן ענא ולא הוו יכלין ואמתינו תרין ותלתא יומין דילמא תטיף בירא ולא טפת ובכן אתנו ללבן ביומא תליתאה ארום ערק יעקב">
+                    <word part="1" trailer="" start_idx="1" end_idx="1" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="583403"/>
+                    <word part="1" trailer=" " start_idx="2" end_idx="4" cons="HWH" voc="HWH" cons_utf8="הוה" voc_utf8="הוה" gloss="to be, to become" language="Aramaic" group="583403"/>
+                    <word part="1" trailer=" " start_idx="6" end_idx="7" cons="KD" voc="KD" cons_utf8="כד" voc_utf8="כד" gloss="when" language="Aramaic" group="583404"/>
+                    <word part="1" trailer=" " start_idx="9" end_idx="16" cons="&gt;JTKNJCW" voc="&gt;JTKNJCW" cons_utf8="איתכנישׁו" voc_utf8="איתכנישׁו" gloss="to gather, sweep up, to die" language="Aramaic" group="583405"/>
+                    <word part="1" trailer=" " start_idx="18" end_idx="22" cons="R&lt;JJ&gt;" voc="R&lt;JJ&gt;" cons_utf8="רעייא" voc_utf8="רעייא" gloss="shepherd" language="Aramaic" group="583406"/>
+                    <word part="1" trailer=" " start_idx="24" end_idx="28" cons="B&lt;JJN" voc="B&lt;JJN" cons_utf8="בעיין" voc_utf8="בעיין" gloss="to be due to, to be about to do, to seek revenge, to hold responsible, to be sought, to be summoned, to be invited, to be found by seeking, to be necessary, to be responsible for, to beseech forgiveness, to ask a question, to ask, to beg, to inquire, to seek for something" language="Aramaic" group="583407"/>
+                    <word part="1" trailer="" start_idx="30" end_idx="30" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="583408"/>
+                    <word part="1" trailer=" " start_idx="31" end_idx="35" cons="MJCTN" voc="MJCTN" cons_utf8="מישׁתן" voc_utf8="מישׁתן" gloss="to drink" language="Aramaic" group="583408"/>
+                    <word part="1" trailer=" " start_idx="37" end_idx="39" cons="&lt;N&gt;" voc="&lt;N&gt;" cons_utf8="ענא" voc_utf8="ענא" gloss="flock sheep and goats" language="Aramaic" group="583409"/>
+                    <word part="1" trailer="" start_idx="41" end_idx="41" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="583410"/>
+                    <word part="1" trailer=" " start_idx="42" end_idx="43" cons="L&gt;" voc="L&gt;" cons_utf8="לא" voc_utf8="לא" gloss="not, no" language="Aramaic" group="583410"/>
+                    <word part="1" trailer=" " start_idx="45" end_idx="47" cons="HWW" voc="HWW" cons_utf8="הוו" voc_utf8="הוו" gloss="to be, to become" language="Aramaic" group="583411"/>
+                    <word part="1" trailer=" " start_idx="49" end_idx="53" cons="JKLJN" voc="JKLJN" cons_utf8="יכלין" voc_utf8="יכלין" gloss="to be able" language="Aramaic" group="583412"/>
+                    <word part="1" trailer="" start_idx="55" end_idx="55" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="583413"/>
+                    <word part="1" trailer=" " start_idx="56" end_idx="61" cons="&gt;MTJNW" voc="&gt;MTJNW" cons_utf8="אמתינו" voc_utf8="אמתינו" gloss="to retard, delay, wait, hope for, await expectantly, calm, ameliorate, be lazy, be delayed, to be slow" language="Aramaic" group="583413"/>
+                    <word part="1" trailer=" " start_idx="63" end_idx="66" cons="TRJN" voc="TRJN" cons_utf8="תרין" voc_utf8="תרין" gloss="two" language="Aramaic" group="583414"/>
+                    <word part="1" trailer="" start_idx="68" end_idx="68" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="583415"/>
+                    <word part="1" trailer=" " start_idx="69" end_idx="72" cons="TLT&gt;" voc="TLT&gt;" cons_utf8="תלתא" voc_utf8="תלתא" gloss="three" language="Aramaic" group="583415"/>
+                    <word part="1" trailer=" " start_idx="74" end_idx="78" cons="JWMJN" voc="JWMJN" cons_utf8="יומין" voc_utf8="יומין" gloss="day" language="Aramaic" group="583416"/>
+                    <word part="1" trailer=" " start_idx="80" end_idx="84" cons="DJLM&gt;" voc="DJLM&gt;" cons_utf8="דילמא" voc_utf8="דילמא" gloss="perhaps, lest" language="Aramaic" group="583417"/>
+                    <word part="1" trailer=" " start_idx="86" end_idx="89" cons="TVJP" voc="TVJP" cons_utf8="תטיף" voc_utf8="תטיף" gloss="to overflow, float" language="Aramaic" group="583418"/>
+                    <word part="1" trailer=" " start_idx="91" end_idx="94" cons="BJR&gt;" voc="BJR&gt;" cons_utf8="בירא" voc_utf8="בירא" gloss="pit, well" language="Aramaic" group="583419"/>
+                    <word part="1" trailer="" start_idx="96" end_idx="96" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="583420"/>
+                    <word part="1" trailer=" " start_idx="97" end_idx="98" cons="L&gt;" voc="L&gt;" cons_utf8="לא" voc_utf8="לא" gloss="not, no" language="Aramaic" group="583420"/>
+                    <word part="1" trailer=" " start_idx="100" end_idx="102" cons="VPT" voc="VPT" cons_utf8="טפת" voc_utf8="טפת" gloss="to die out, be extinguished" language="Aramaic" group="583421"/>
+                    <word part="1" trailer="" start_idx="104" end_idx="105" cons="WB" voc="WB" cons_utf8="וב" voc_utf8="וב" gloss="also, and" language="Aramaic" group="583422"/>
+                    <word part="1" trailer=" " start_idx="106" end_idx="107" cons="KN" voc="KN" cons_utf8="כן" voc_utf8="כן" gloss="at that time in the past, then" language="Aramaic" group="583422"/>
+                    <word part="1" trailer=" " start_idx="109" end_idx="112" cons="&gt;TNW" voc="&gt;TNW" cons_utf8="אתנו" voc_utf8="אתנו" gloss="to repeat, to be told" language="Aramaic" group="583423"/>
+                    <word part="1" trailer="" start_idx="114" end_idx="114" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="583424"/>
+                    <word part="1" trailer=" " start_idx="115" end_idx="117" cons="LBN" voc="LBN" cons_utf8="לבן" voc_utf8="לבן" language="Aramaic" group="583424"/>
+                    <word part="1" trailer="" start_idx="119" end_idx="119" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="583425"/>
+                    <word part="1" trailer=" " start_idx="120" end_idx="123" cons="JWM&gt;" voc="JWM&gt;" cons_utf8="יומא" voc_utf8="יומא" gloss="day" language="Aramaic" group="583425"/>
+                    <word part="1" trailer=" " start_idx="125" end_idx="130" cons="TLJT&gt;H" voc="TLJT&gt;H" cons_utf8="תליתאה" voc_utf8="תליתאה" gloss="tertiary, third" language="Aramaic" group="583426"/>
+                    <word part="1" trailer=" " start_idx="132" end_idx="135" cons="&gt;RWM" voc="&gt;RWM" cons_utf8="ארום" voc_utf8="ארום" gloss="since, because" language="Aramaic" group="583427"/>
+                    <word part="1" trailer=" " start_idx="137" end_idx="139" cons="&lt;RQ" voc="&lt;RQ" cons_utf8="ערק" voc_utf8="ערק" gloss="to flee" language="Aramaic" group="583428"/>
+                    <word part="1" trailer="" start_idx="141" end_idx="144" cons="J&lt;QB" voc="J&lt;QB" cons_utf8="יעקב" voc_utf8="יעקב" language="Aramaic" group="583429"/>
+                </segment>
+            </verse>
+        </chapter>
+    </book>
+</text>

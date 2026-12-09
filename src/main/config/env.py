@@ -38,7 +38,6 @@ TF_REPO: Optional[str] = os.getenv("TF_REPO")
 
 GEMINI_API_KEY: Optional[str] = os.getenv("GEMINI_API_KEY")
 
-# Boolean flags evaluated from environment strings
 SHOULD_FETCH_ARAMAIC: bool = os.getenv("SHOULD_FETCH_ARAMAIC") == "True"
 SHOULD_TRANSFORM_LINE_WITH_REGEX: bool = (
     os.getenv("SHOULD_TRANSFORM_LINE_WITH_REGEX") == "True"

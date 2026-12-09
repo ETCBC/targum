@@ -16,46 +16,21 @@ HIERARCHY = [
     "chapter",
     "verse",
     "segment",
-    "word_group",
-    "lexeme",
     "word",
 ]
 
 SCHEMA_ROWS = [
-    ("word_group", "id", "word_group_id"),
-    ("word_group", "rank", "word_group_rank"),
-    ("word_group", "reading", "word_group_reading"),
-    ("word_group", "g_voc", "word_group_voc"),
-    ("word_group", "g_cons", "word_group_cons"),
-    ("word_group", "g_voc_utf8", "word_group_voc_utf8"),
-    ("word_group", "g_cons_utf8", "word_group_cons_utf8"),
-    ("word", "source", "word_source"),
     ("word", "part", "word_part"),
     ("word", "trailer", "word_trailer"),
     ("word", "start_idx", "word_start_idx"),
     ("word", "end_idx", "word_end_idx"),
-    ("word", "uid", "word_uid"),
-    ("word", "lex", "word_lex"),
-    ("word", "lex0", "word_lex0"),
-    ("word", "lex_utf8", "word_lex_utf8"),
     ("word", "cons", "word_cons"),
     ("word", "voc", "word_voc"),
     ("word", "cons_utf8", "word_cons_utf8"),
     ("word", "voc_utf8", "word_voc_utf8"),
-    ("word", "root", "word_root"),
-    ("word", "gn", "word_gn"),
-    ("word", "vs", "word_vs"),
-    ("word", "sp", "word_sp"),
-    ("word", "st", "word_st"),
-    ("word", "nu", "word_nu"),
     ("word", "gloss", "word_gloss"),
-    ("word", "definition", "word_definition"),
-    ("word", "description", "word_description"),
-    ("lexeme", "lex", "lexeme_lex"),
-    ("lexeme", "lex0", "lexeme_lex0"),
-    ("lexeme", "lex_utf8", "lexeme_lex_utf8"),
-    ("lexeme", "freq_lex", "lexeme_freq_lex"),
-    ("lexeme", "rank_lex", "lexeme_rank_lex"),
+    ("word", "language", "word_language"),
+    ("word", "group", "word_g_id"),
     ("segment", "id", "segment_id"),
     ("segment", "start_idx", "segment_start_idx"),
     ("segment", "end_idx", "segment_end_idx"),
@@ -75,18 +50,27 @@ SCHEMA_ROWS = [
 ]
 
 
+UNPUBLISHED = (
+    "word_source",
+    "word_st",
+    "word_nu",
+    "word_definition",
+    "word_nametype",
+    "word_voc_source",
+    "word_placement",
+    "word_lex_rule",
+    "word_gn_rule",
+    "word_vs_rule",
+)
+
+RELEASE_SUFFIX = "_tf_v03"
+
 TAGS = [row[0] for row in SCHEMA_ROWS]
 ATTRS = [row[1] for row in SCHEMA_ROWS]
 COLS = [row[2] for row in SCHEMA_ROWS]
 
 
 class TFPipeline:
-    """Convert the relational representation of the corpus into a Text-Fabric dataset.
-
-    One instance serialises a range of a single publication view into a well formed XML
-    document that follows the node hierarchy declared above, writes that document beneath
-    ``xml/``, and then invokes the compiler that produces the Text-Fabric feature files.
-    """
 
     COUNTER = 1
 
@@ -172,14 +156,17 @@ class TFPipeline:
                     parent_level = HIERARCHY[level_idx - 1]
                     parent_changed = just_created[parent_level]
 
-                if level == HIERARCHY[-1] or current_identifiers[level] != identifier or parent_changed:
+                if (
+                    level == HIERARCHY[-1]
+                    or current_identifiers[level] != identifier
+                    or parent_changed
+                ):
                     is_new = True
 
                 just_created[level] = is_new
 
                 if is_new:
                     new_el = ET.Element(level, level_attrs)
-
 
                     for child_level in HIERARCHY[level_idx + 1 :]:
                         current_identifiers[child_level] = None
@@ -226,7 +213,9 @@ class TFPipeline:
             env = dict(os.environ)
             src_dir = str(BASE_DIR / "src")
             existing = env.get("PYTHONPATH")
-            env["PYTHONPATH"] = f"{src_dir}{os.pathsep}{existing}" if existing else src_dir
+            env["PYTHONPATH"] = (
+                f"{src_dir}{os.pathsep}{existing}" if existing else src_dir
+            )
             result = subprocess.run(
                 [sys.executable, script_name],
                 cwd=PROGRAMS_DIR,
@@ -237,6 +226,19 @@ class TFPipeline:
             if result.stdout:
                 print("Output:\n", result.stdout)
 
+            import yaml
+
+            config_path = BASE_DIR / "app" / "config.yaml"
+            config = (
+                yaml.safe_load(config_path.read_text()) if config_path.exists() else {}
+            )
+            version = str((config.get("provenanceSpec") or {}).get("version", ""))
+            if version and not list((BASE_DIR / "tf" / version).glob("*.tf")):
+                raise RuntimeError(
+                    f"{script_name} exited 0 but tf/{version} holds no .tf file; "
+                    f"see the compile log above for the error"
+                )
+
             TFPipeline.invalidate_corpus_caches()
 
         except subprocess.CalledProcessError as e:
@@ -246,19 +248,6 @@ class TFPipeline:
 
     @staticmethod
     def invalidate_corpus_caches() -> List[str]:
-        """Delete the binary index that reading clients cache inside each corpus directory.
-
-        The index is keyed on the name of the corpus and holds no staleness check against the
-        feature files beside it, so a rebuild would otherwise leave it answering for the
-        previous version of the dataset. The cache lives on disk rather than in a running
-        process, so restarting a client does not clear it. Invalidation therefore belongs in
-        the step that produces a new dataset.
-
-        Only a directory named exactly ``.cfm`` immediately below a version directory of
-        ``tf/`` is removed. The feature sources and the binary cache that the compiler itself
-        rebuilds are left untouched. Removal is attempted rather than required, so a cache that
-        cannot be deleted is reported without failing a compile that has already succeeded.
-        """
         removed: List[str] = []
         tf_root = BASE_DIR / "tf"
         if not tf_root.is_dir():
@@ -275,7 +264,8 @@ class TFPipeline:
         return removed
 
 
-if __name__ == "__main__":
+def release_windows():
+    out = []
     psj_view_ids = [
         (3065, 4594),
         (4595, 5803),
@@ -284,47 +274,47 @@ if __name__ == "__main__":
         (7937, 8895),
     ]
     for start_id, end_id in psj_view_ids:
-        print(f"\n--- Processing range: {start_id} to {end_id} ---")
-        tf_pipeline = TFPipeline(range_start=start_id, range_end=end_id)
-        tf_pipeline.from_view("psj_tf")
+        out.append(("psj" + RELEASE_SUFFIX, start_id, end_id, None, ""))
 
     fg_view_id_ranges = [
-        (275, 485),  # Fragment Targum P Genesis
-        (486, 665),  # Fragment Targum P Exodus
-        (666, 698),  # Fragment Targum P Leviticus
-        (732, 823),  # Fragment Targum P Numbers
-        (824, 901),  # Fragment Targum P Deuteronomy
-        (902, 905),  # Fragment Targum Pa Exodus
-        (906, 1155),  # Fragment Targum V Genesis
-        (1156, 1364),  # Fragment Targum V Exodus
-        (1365, 1444),  # Fragment Targum V Leviticus
-        (1445, 1607),  # Fragment Targum V Numbers
-        (1608, 1826),  # Fragment Targum V Deuteronomy
-        (18099, 18099),  # Fragment Targum N Genesis
-        (18100, 18100),  # Fragment Targum N Leviticus
-        (18101, 18105),  # Fragment Targum N Deuteronomy
+        (275, 485),
+        (486, 665),
+        (666, 698),
+        (732, 823),
+        (824, 901),
+        (902, 905),
+        (906, 1155),
+        (1156, 1364),
+        (1365, 1444),
+        (1445, 1607),
+        (1608, 1826),
+        (18099, 18099),
+        (18100, 18100),
+        (18101, 18105),
     ]
     for start_id, end_id in fg_view_id_ranges:
-        print(f"\n--- Processing range: {start_id} to {end_id} ---")
-        tf_pipeline = TFPipeline(range_start=start_id, range_end=end_id)
-        tf_pipeline.from_view("frag_targ_tf")
+        out.append(("frag_targ" + RELEASE_SUFFIX, start_id, end_id, None, ""))
 
     from main.loaders.db import db as _db
 
     with _db.get_cursor() as _cur:
         _cur.execute(
-            "SELECT DISTINCT text_text FROM cairo_genizah_tf ORDER BY text_text"
+            "SELECT DISTINCT text_text FROM cairo_genizah"
+            + RELEASE_SUFFIX
+            + " ORDER BY text_text"
         )
         cg_manuscripts = [r[0] for r in _cur.fetchall()]
 
     for manuscript in cg_manuscripts:
-        print(f"\n--- Processing manuscript: {manuscript} ---")
-        tf_pipeline = TFPipeline(
-            range_start=0,
-            range_end=0,
-            where_sql="text_text = " + repr(manuscript).replace('"', "'"),
+        out.append(
+            (
+                "cairo_genizah" + RELEASE_SUFFIX,
+                0,
+                0,
+                "text_text = " + repr(manuscript).replace('"', "'"),
+                "",
+            )
         )
-        tf_pipeline.from_view("cairo_genizah_tf")
 
     neofiti_full_ids = [
         (12248, 13771),
@@ -334,22 +324,30 @@ if __name__ == "__main__":
         (17133, 18091),
     ]
     for start_id, end_id in neofiti_full_ids:
-        print(f"\n--- Processing range: {start_id} to {end_id} ---")
-        tf_pipeline = TFPipeline(
-            range_start=start_id, range_end=end_id, file_suffix="_FULL_TEXT"
+        out.append(
+            ("neofiti_full" + RELEASE_SUFFIX, start_id, end_id, None, "_FULL_TEXT")
         )
-        tf_pipeline.from_view("neofiti_full_tf")
 
     onqelos_ids = [
-        (15371, 16903),  # Genesis
-        (16904, 18116),  # Exodus
-        (18117, 18976),  # Leviticus
-        (18977, 20264),  # Numbers
-        (20265, 21223),  # Deuteronomy
+        (15371, 16903),
+        (16904, 18116),
+        (18117, 18976),
+        (18977, 20264),
+        (20265, 21223),
     ]
     for start_id, end_id in onqelos_ids:
-        print(f"\n--- Processing range: {start_id} to {end_id} ---")
-        tf_pipeline = TFPipeline(range_start=start_id, range_end=end_id)
-        tf_pipeline.from_view("onqelos_tf")
+        out.append(("onqelos" + RELEASE_SUFFIX, start_id, end_id, None, ""))
+    return out
+
+
+if __name__ == "__main__":
+    for view, start_id, end_id, where_sql, file_suffix in release_windows():
+        print(f"\n--- Processing {view}: {where_sql or f'{start_id} to {end_id}'} ---")
+        kwargs = {"range_start": start_id, "range_end": end_id}
+        if where_sql:
+            kwargs["where_sql"] = where_sql
+        if file_suffix:
+            kwargs["file_suffix"] = file_suffix
+        TFPipeline(**kwargs).from_view(view)
 
     TFPipeline.convert_xml_to_tf()

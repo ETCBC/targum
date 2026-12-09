@@ -34,7 +34,6 @@ def pin_repo_location():
 XNEST = "xnest"
 TNEST = "tnest"
 TSIB = "tsiblings"
-LEXEMES = "lexemes"
 
 INT_FEATURES = {
     "id",
@@ -46,17 +45,20 @@ INT_FEATURES = {
     "part",
 }
 
-PARENT_EDGE_TAGS = {"word", "word_group", "segment"}
+PARENT_EDGE_TAGS = {"word", "segment"}
 SIBLING_EDGE_TAGS = {"word", "segment"}
 
 SLOT_TAG = "word"
 
-LEXEME_TAG = "lexeme"
-LEXEME_KEY = "rank_lex"
-
 TEXT_TAG = "text"
 TEXT_KEY = "text"
 TEXTS = "texts"
+
+SEGMENT_TAG = "segment"
+SEGMENT_KEY = "id"
+SEGMENTS = "segments"
+
+RESUMED = "resumed"
 
 CROSSREF = "crossref"
 ADDRESSES = "addresses"
@@ -73,7 +75,7 @@ class XMLToTFConverter(XMLConvert):
         options = dict(
             verbose=3,
             xml="latest",
-            tf="0.1",
+            tf="1.0",
         )
         options.update(kwargs)
 
@@ -84,7 +86,6 @@ class XMLToTFConverter(XMLConvert):
 
     @staticmethod
     def convertTaskCustom(self):
-        """Implementation of the convert task, which sets up the walker machinery."""
         if not self.good:
             return
 
@@ -134,7 +135,6 @@ class XMLToTFConverter(XMLConvert):
         )
 
     def getDirector(self):
-        """Factory for the director function that walks the sources and yields actions."""
         verbose = self.verbose
         xmlPath = self.xmlPath
         featureMeta = self.featureMeta
@@ -153,7 +153,6 @@ class XMLToTFConverter(XMLConvert):
         parser = self.getParser()
 
         def walkNode(cv, cur, xnode):
-            """Deal with a single element, recursively."""
             tag = etree.QName(xnode.tag).localname
 
             wants_parent_edge = tag in PARENT_EDGE_TAGS
@@ -163,17 +162,18 @@ class XMLToTFConverter(XMLConvert):
             cur[XNEST].append((tag, atts))
 
             curNode = beforeChildren(cv, cur, xnode, tag, atts)
+            resumed = cur.get(RESUMED, False)
 
             if curNode is not None:
                 if len(cur[TNEST]):
-                    if wants_parent_edge:
+                    if wants_parent_edge and not resumed:
                         parentNode = cur[TNEST][-1]
                         cv.edge(curNode, parentNode, parent=None)
 
                 cur[TNEST].append(curNode)
 
                 if len(cur[TSIB]):
-                    if wants_sibling_edge:
+                    if wants_sibling_edge and not resumed:
                         siblings = cur[TSIB][-1]
                         nSiblings = len(siblings)
                         for i, sib in enumerate(siblings):
@@ -197,16 +197,19 @@ class XMLToTFConverter(XMLConvert):
             afterTag(cv, cur, xnode, tag, atts)
 
         def beforeChildren(cv, cur, xnode, tag, atts):
-            """Open the node for this element, if it takes one, and return it."""
+            cur[RESUMED] = False
             if tag in PASS_THROUGH:
                 return None
             curNode = None
 
-            if tag == LEXEME_TAG:
-                key = atts.get(LEXEME_KEY)
+            if tag == SEGMENT_TAG:
+                key = atts.get(SEGMENT_KEY)
                 if not key:
-                    return None
-                known = cur.setdefault(LEXEMES, {})
+                    curNode = cv.node(tag)
+                    if len(atts):
+                        cv.feature(curNode, **atts)
+                    return curNode
+                known = cur.setdefault(SEGMENTS, {})
                 curNode = known.get(key)
                 if curNode is None:
                     curNode = cv.node(tag)
@@ -214,6 +217,7 @@ class XMLToTFConverter(XMLConvert):
                     known[key] = curNode
                 else:
                     cv.resume(curNode)
+                    cur[RESUMED] = True
                 return curNode
 
             if tag == TEXT_TAG:
@@ -231,6 +235,7 @@ class XMLToTFConverter(XMLConvert):
                     known[key] = curNode
                 else:
                     cv.resume(curNode)
+                    cur[RESUMED] = True
                 cur[ADDRESS_NOW]["manuscript"] = atts.get("manuscript", key)
                 cur[ADDRESS_NOW]["view"] = atts.get("view")
                 return curNode
@@ -258,25 +263,22 @@ class XMLToTFConverter(XMLConvert):
             return curNode
 
         def afterChildren(cv, cur, xnode, tag, atts, curNode):
-            """Close the node that this element opened, and no other."""
             if curNode is not None:
                 cv.terminate(curNode)
 
         def afterTag(cv, cur, xnode, tag, atts):
-            """Deal with the material following an element and before the next tag."""
             pass
 
         def director(cv):
-            """Walk the XML sources, firing the actions that build the dataset."""
             cur = {}
             i = 0
-            cur[LEXEMES] = {}
             cur[TEXTS] = {}
             cur[ADDRESSES] = {}
             cur[ADDRESS_NOW] = {}
 
             for xmlFolder, xmlFiles in sorted(
-                self.getXML(), key=lambda folderAndFiles: _manuscript_order(folderAndFiles[0])
+                self.getXML(),
+                key=lambda folderAndFiles: _manuscript_order(folderAndFiles[0]),
             ):
                 for xmlFile in xmlFiles:
                     i += 1
@@ -294,6 +296,7 @@ class XMLToTFConverter(XMLConvert):
                         cur[XNEST] = []
                         cur[TNEST] = []
                         cur[TSIB] = []
+                        cur[SEGMENTS] = {}
 
                         walkNode(cv, cur, root)
 
@@ -304,7 +307,7 @@ class XMLToTFConverter(XMLConvert):
                 if len(witnesses) < 2:
                     continue
                 for i, (msA, viewA, nodeA) in enumerate(witnesses):
-                    for msB, viewB, nodeB in witnesses[i + 1:]:
+                    for msB, viewB, nodeB in witnesses[i + 1 :]:
                         if msA != msB:
                             relation = "witness"
                         elif viewA != viewB:
@@ -317,7 +320,8 @@ class XMLToTFConverter(XMLConvert):
             console(
                 f"crossref: {sum(nEdges.values()):,} ordered edges over "
                 f"{sum(1 for w in cur[ADDRESSES].values() if len(w) > 1):,} shared addresses ("
-                + ", ".join(f"{n:,} {r}" for r, n in sorted(nEdges.items())) + ")"
+                + ", ".join(f"{n:,} {r}" for r, n in sorted(nEdges.items()))
+                + ")"
             )
 
             for fName in featureMeta:
@@ -340,11 +344,6 @@ class XMLToTFConverter(XMLConvert):
 
 APP_OVERRIDES = {
     ("writing",): "hbo",
-    ("typeDisplay", "lexeme"): {
-        "lexOcc": "word",
-        "template": "{lex}",
-        "features": "lex lex0 lex_utf8 freq_lex rank_lex",
-    },
     ("docs", "featureBase"): "{docBase}/transcription.md#<feature>",
     ("docs", "docPage"): "about",
     ("docs", "featurePage"): "transcription",
@@ -358,17 +357,17 @@ APP_OVERRIDES = {
         "template": "{type}",
         "features": "type start_idx end_idx",
     },
-    ("typeDisplay", "word_group"): {
-        "template": "{g_voc}",
-        "features": "reading rank",
-    },
 }
 
-APP_REMOVALS = [("provenanceSpec", "webUrlLex"), ("provenanceSpec", "webLexId")]
+APP_REMOVALS = [
+    ("provenanceSpec", "webUrlLex"),
+    ("provenanceSpec", "webLexId"),
+    ("typeDisplay", "word_group"),
+    ("typeDisplay", "lexeme"),
+]
 
 
 def restore_app_overrides():
-    """Re-apply the authored application settings that the final task overwrites."""
     import yaml
 
     from main.config.env import BASE_DIR
@@ -397,8 +396,9 @@ def restore_app_overrides():
 
     if changed:
         with open(path, "w", encoding="utf-8") as fh:
-            yaml.safe_dump(config, fh, sort_keys=True, allow_unicode=True,
-                           default_flow_style=False)
+            yaml.safe_dump(
+                config, fh, sort_keys=True, allow_unicode=True, default_flow_style=False
+            )
         print("restored app/config.yaml: %s" % ", ".join(changed))
     return changed
 

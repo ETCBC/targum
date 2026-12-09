@@ -1,0 +1,346 @@
+<?xml version="1.0" ?>
+<text text="cairo_genizah_targum_fragment_h" manuscript="cairo_genizah_targum_fragment_h" view="diplomatic">
+    <book book="Genesis" id="1">
+        <chapter chapter="15">
+            <verse verse="1" line="BTR PTGMJJ&gt; H&gt;LJJN MN D&gt;TKNCW KL MLKJ &gt;R.. LMSDR&gt; SDRJ QRB&gt; &lt;M &gt;BRM YDJQJJ&gt; WNPLW QDM... WQVL MNHWN &gt;RB&lt;H MLKJN WXZR TC&lt; MCJRJJN XC. &gt;BRM BLJBJH W&gt;MR W&gt;JJ K&lt;N &lt;LJ M&gt; DLM&gt; DQBLJT &gt;GR MYWTJ B&lt;LM&gt; HDJN WLJT LJ XWLQ B&lt;LM&gt; D&gt;TJ &gt;W DLM&gt; DJ J&gt;JZLWN &gt;XJHWN WQRJBJHWN DQVJLJJ&gt; H&gt;LJJN DJNPLW QDMJ WJTNWN BKRKJHWN WBMDJNTHWN WJYVRPWN &lt;MHWN LJGJWNJN SGJN W&gt;TJJN &lt;LJJ &gt;WDLM&gt; DHWWH BJJDJN MYWWN QLJLN BZMN. QDMJJ&gt; DJNPLW QDMJ W&gt;TQJJMJN &lt;LJ &gt;W DL.. DL&gt; .CTKX BJJDJ BZMN&gt; TNJJN&gt; WJTXLL BJ CM CMJJ&gt; BG.. KDJN HWWH PTGM DNBW MN QDM &gt;DNJ &lt;L &gt;BRM YDJQJ&gt; LMJMR L&gt; TDXWL &gt;BRM &gt;P &lt;L GB DMTKNCJN &lt;LJK LJGJWNJN SGJN W&gt;TJJN &lt;LJJK MJMRJ TRJS LK B&lt;LM&gt; HDJN WMG. &lt;LJK L&lt;LM&gt; D&gt;TJ &gt;P &lt;L GB DJ MSRJT B&lt;LJ DBBJK B...JK B&lt;LM&gt; HDJN &gt;GR &lt;BDJK VBJJ&gt; MTQNJN LK L&lt;LM&gt; D&gt;TJ" line_utf8="בתר פתגמייא האליין מן דאתכנשׁו כל מלכי אר.. למסדרא סדרי קרבא עם אברם צדיקייא ונפלו קדמ... וקטל מנהון ארבעה מלכין וחזר תשׁע משׁיריין חשׁ. אברם בליביה ואמר ואיי כען עלי מא דלמא דקבלית אגר מצותי בעלמא הדין ולית לי חולק בעלמא דאתי או דלמא די יאיזלון אחיהון וקריביהון דקטילייא האליין דינפלו קדמי ויתנון בכרכיהון ובמדינתהון ויצטרפון עמהון ליגיונין סגין ואתיין עליי אודלמא דהווה ביידין מצוון קלילן בזמנ. קדמייא דינפלו קדמי ואתקיימין עלי או דל.. דלא .שׁתכח ביידי בזמנא תניינא ויתחלל בי שׁם שׁמייא בג.. כדין הווה פתגם דנבו מן קדם אדני על אברם צדיקיא למימר לא תדחול אברם אף על גב דמתכנשׁין עליך ליגיונין סגין ואתיין עלייך מימרי תריס לך בעלמא הדין ומג. עליך לעלמא דאתי אף על גב די מסרית בעלי דבביך ב...יך בעלמא הדין אגר עבדיך טבייא מתקנין לך לעלמא דאתי">
+                <segment id="916780" start_idx="1" end_idx="40" type="unmarked_text" rank="1" segment="BTR PTGMJJ&gt; H&gt;LJJN MN D&gt;TKNCW KL MLKJ &gt;R" segment_utf8="בתר פתגמייא האליין מן דאתכנשׁו כל מלכי אר">
+                    <word part="1" trailer=" " start_idx="1" end_idx="3" cons="BTR" voc="BTR" cons_utf8="בתר" voc_utf8="בתר" gloss="after | in space, after" language="Aramaic" group="49865"/>
+                    <word part="1" trailer=" " start_idx="5" end_idx="11" cons="PTGMJJ&gt;" voc="PTGMJJ&gt;" cons_utf8="פתגמייא" voc_utf8="פתגמייא" gloss="matter, statement" language="Aramaic" group="49866"/>
+                    <word part="1" trailer=" " start_idx="13" end_idx="18" cons="H&gt;LJJN" voc="H&gt;LJJN" cons_utf8="האליין" voc_utf8="האליין" gloss="these" language="Aramaic" group="49867"/>
+                    <word part="1" trailer=" " start_idx="20" end_idx="21" cons="MN" voc="MN" cons_utf8="מן" voc_utf8="מן" gloss="from" language="Aramaic" group="49868"/>
+                    <word part="1" trailer="" start_idx="23" end_idx="23" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="49869"/>
+                    <word part="1" trailer=" " start_idx="24" end_idx="29" cons="&gt;TKNCW" voc="&gt;TKNCW" cons_utf8="אתכנשׁו" voc_utf8="אתכנשׁו" gloss="to gather, sweep up, to be assembled" language="Aramaic" group="49869"/>
+                    <word part="1" trailer=" " start_idx="31" end_idx="32" cons="KL" voc="KL" cons_utf8="כל" voc_utf8="כל" gloss="impediment, all, every, as a postpositive with resumptive pronominal suffixes" language="Aramaic" group="49870"/>
+                    <word part="1" trailer=" " start_idx="34" end_idx="37" cons="MLKJ" voc="MLKJ" cons_utf8="מלכי" voc_utf8="מלכי" gloss="king" language="Aramaic" group="49871"/>
+                    <word part="1" trailer="" start_idx="39" end_idx="40" cons="&gt;R" voc="&gt;R" cons_utf8="אר" voc_utf8="אר" gloss="Earth, ground, land" language="Aramaic" group="49872"/>
+                </segment>
+                <segment id="916781" start_idx="41" end_idx="42" type="broken_text" rank="2" segment=".." segment_utf8="..">
+                    <word part="2" trailer=" " start_idx="41" end_idx="42" cons=".." voc=".." cons_utf8=".." voc_utf8=".." language="Aramaic" group="49872"/>
+                </segment>
+                <segment id="916783" start_idx="44" end_idx="85" type="unmarked_text" rank="4" segment="LMSDR&gt; SDRJ QRB&gt; &lt;M &gt;BRM YDJQJJ&gt; WNPLW QDM" segment_utf8="למסדרא סדרי קרבא עם אברם צדיקייא ונפלו קדמ">
+                    <word part="1" trailer="" start_idx="44" end_idx="44" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="49873"/>
+                    <word part="1" trailer=" " start_idx="45" end_idx="49" cons="MSDR&gt;" voc="MSDR&gt;" cons_utf8="מסדרא" voc_utf8="מסדרא" gloss="to arrange, to set in order, to wage war, to prepare armor" language="Aramaic" group="49873"/>
+                    <word part="1" trailer=" " start_idx="51" end_idx="54" cons="SDRJ" voc="SDRJ" cons_utf8="סדרי" voc_utf8="סדרי" gloss="rank, order, arrangement, sequence" language="Aramaic" group="49874"/>
+                    <word part="1" trailer=" " start_idx="56" end_idx="59" cons="QRB&gt;" voc="QRB&gt;" cons_utf8="קרבא" voc_utf8="קרבא" gloss="battle, war" language="Aramaic" group="49875"/>
+                    <word part="1" trailer=" " start_idx="61" end_idx="62" cons="&lt;M" voc="&lt;M" cons_utf8="עם" voc_utf8="עם" gloss="with" language="Aramaic" group="49876"/>
+                    <word part="1" trailer=" " start_idx="64" end_idx="67" cons="&gt;BRM" voc="&gt;BRM" cons_utf8="אברם" voc_utf8="אברם" language="Aramaic" group="49877"/>
+                    <word part="1" trailer=" " start_idx="69" end_idx="75" cons="YDJQJJ&gt;" voc="YDJQJJ&gt;" cons_utf8="צדיקייא" voc_utf8="צדיקייא" gloss="righteous, righteous person" language="Aramaic" group="49878"/>
+                    <word part="1" trailer="" start_idx="77" end_idx="77" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49879"/>
+                    <word part="1" trailer=" " start_idx="78" end_idx="81" cons="NPLW" voc="NPLW" cons_utf8="נפלו" voc_utf8="נפלו" gloss="to embrace, to descend, to befall, to occur, to be given, to come into possession, to break out, to fall, to overwhelm, to prostrate, to throw down, to impose" language="Aramaic" group="49879"/>
+                    <word part="1" trailer="" start_idx="83" end_idx="85" cons="QDM" voc="QDM" cons_utf8="קדמ" voc_utf8="קדמ" gloss="before" language="Aramaic" group="49880"/>
+                </segment>
+                <segment id="916784" start_idx="86" end_idx="88" type="broken_text" rank="5" segment="..." segment_utf8="...">
+                    <word part="2" trailer=" " start_idx="86" end_idx="88" cons="..." voc="..." cons_utf8="..." voc_utf8="..." language="Aramaic" group="49880"/>
+                </segment>
+                <segment id="916786" start_idx="90" end_idx="131" type="unmarked_text" rank="7" segment="WQVL MNHWN &gt;RB&lt;H MLKJN WXZR TC&lt; MCJRJJN XC" segment_utf8="וקטל מנהון ארבעה מלכין וחזר תשׁע משׁיריין חשׁ">
+                    <word part="1" trailer="" start_idx="90" end_idx="90" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49881"/>
+                    <word part="1" trailer=" " start_idx="91" end_idx="93" cons="QVL" voc="QVL" cons_utf8="קטל" voc_utf8="קטל" gloss="to kill, to behead, to execute, to have killed, to kill lawfully, to kill many, to order killed, to enable to kill, to be killed, to be lawfully executed" language="Aramaic" group="49881"/>
+                    <word part="1" trailer=" " start_idx="95" end_idx="99" cons="MNHWN" voc="MNHWN" cons_utf8="מנהון" voc_utf8="מנהון" gloss="from" language="Aramaic" group="49882"/>
+                    <word part="1" trailer=" " start_idx="101" end_idx="105" cons="&gt;RB&lt;H" voc="&gt;RB&lt;H" cons_utf8="ארבעה" voc_utf8="ארבעה" gloss="four" language="Aramaic" group="49883"/>
+                    <word part="1" trailer=" " start_idx="107" end_idx="111" cons="MLKJN" voc="MLKJN" cons_utf8="מלכין" voc_utf8="מלכין" gloss="king" language="Aramaic" group="49884"/>
+                    <word part="1" trailer="" start_idx="113" end_idx="113" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49885"/>
+                    <word part="1" trailer=" " start_idx="114" end_idx="116" cons="XZR" voc="XZR" cons_utf8="חזר" voc_utf8="חזר" gloss="to return, to change back, to retract, to change one's mind, to turn around, to turn away, to repent, to do something again, to restore possession, to give back, to pay back, to turn back, to go around and around, to surround, to restore, to answer, to do again, to turn something around, to turn something away, to turn, to turn over, to change, to make to repeat, to make go around, to turn oneself around, to go around, to be returned" language="Aramaic" group="49885"/>
+                    <word part="1" trailer=" " start_idx="118" end_idx="120" cons="TC&lt;" voc="TC&lt;" cons_utf8="תשׁע" voc_utf8="תשׁע" gloss="nine" language="Aramaic" group="49886"/>
+                    <word part="1" trailer=" " start_idx="122" end_idx="128" cons="MCJRJJN" voc="MCJRJJN" cons_utf8="משׁיריין" voc_utf8="משׁיריין" gloss="camp" language="Aramaic" group="49887"/>
+                    <word part="1" trailer="" start_idx="130" end_idx="131" cons="XC" voc="XC" cons_utf8="חשׁ" voc_utf8="חשׁ" gloss="to think, calculate, to think a thought about, u to think" language="Aramaic" group="49888"/>
+                </segment>
+                <segment id="916787" start_idx="132" end_idx="132" type="broken_text" rank="8" segment="." segment_utf8=".">
+                    <word part="2" trailer=" " start_idx="132" end_idx="132" cons="." voc="." cons_utf8="." voc_utf8="." language="Aramaic" group="49888"/>
+                </segment>
+                <segment id="916789" start_idx="134" end_idx="247" type="unmarked_text" rank="10" segment="&gt;BRM BLJBJH W&gt;MR W&gt;JJ K&lt;N &lt;LJ M&gt; DLM&gt; DQBLJT &gt;GR MYWTJ B&lt;LM&gt; HDJN WLJT LJ XWLQ B&lt;LM&gt; D&gt;TJ &gt;W DLM&gt; DJ J&gt;JZLWN &gt;XJHW" segment_utf8="אברם בליביה ואמר ואיי כען עלי מא דלמא דקבלית אגר מצותי בעלמא הדין ולית לי חולק בעלמא דאתי או דלמא די יאיזלון אחיהו">
+                    <word part="1" trailer=" " start_idx="134" end_idx="137" cons="&gt;BRM" voc="&gt;BRM" cons_utf8="אברם" voc_utf8="אברם" language="Aramaic" group="49889"/>
+                    <word part="1" trailer="" start_idx="139" end_idx="139" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49890"/>
+                    <word part="1" trailer=" " start_idx="140" end_idx="144" cons="LJBJH" voc="LJBJH" cons_utf8="ליביה" voc_utf8="ליביה" gloss="to delete, heart, mind" language="Aramaic" group="49890"/>
+                    <word part="1" trailer="" start_idx="146" end_idx="146" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49891"/>
+                    <word part="1" trailer=" " start_idx="147" end_idx="149" cons="&gt;MR" voc="&gt;MR" cons_utf8="אמר" voc_utf8="אמר" gloss="to say, command, speak" language="Aramaic" group="49891"/>
+                    <word part="1" trailer=" " start_idx="151" end_idx="154" cons="W&gt;JJ" voc="W&gt;JJ" cons_utf8="ואיי" voc_utf8="ואיי" gloss="alas, woe" language="Aramaic" group="49892"/>
+                    <word part="1" trailer=" " start_idx="156" end_idx="158" cons="K&lt;N" voc="K&lt;N" cons_utf8="כען" voc_utf8="כען" gloss="introducing direct discourse or a separate subject or logical consequence, now" language="Aramaic" group="49893"/>
+                    <word part="1" trailer=" " start_idx="160" end_idx="162" cons="&lt;LJ" voc="&lt;LJ" cons_utf8="עלי" voc_utf8="עלי" gloss="to, upon, against" language="Aramaic" group="49894"/>
+                    <word part="1" trailer=" " start_idx="164" end_idx="165" cons="M&gt;" voc="M&gt;" cons_utf8="מא" voc_utf8="מא" gloss="what?" language="Aramaic" group="49895"/>
+                    <word part="1" trailer=" " start_idx="167" end_idx="170" cons="DLM&gt;" voc="DLM&gt;" cons_utf8="דלמא" voc_utf8="דלמא" gloss="perhaps, lest" language="Aramaic" group="49896"/>
+                    <word part="1" trailer="" start_idx="172" end_idx="172" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="49897"/>
+                    <word part="1" trailer=" " start_idx="173" end_idx="177" cons="QBLJT" voc="QBLJT" cons_utf8="קבלית" voc_utf8="קבלית" gloss="to receive, to accept, to consent, to undertake, to acquire, to bear, to manage, to welcome, to lease, to catch, to conceive, to succeed, to thank, to greet, to expect, to begin, to oppose, to parallel, to confront, to complain, to contract, to be accused, to be accepted" language="Aramaic" group="49897"/>
+                    <word part="1" trailer=" " start_idx="179" end_idx="181" cons="&gt;GR" voc="&gt;GR" cons_utf8="אגר" voc_utf8="אגר" gloss="wages, hire" language="Aramaic" group="49898"/>
+                    <word part="1" trailer=" " start_idx="183" end_idx="187" cons="MYWTJ" voc="MYWTJ" cons_utf8="מצותי" voc_utf8="מצותי" gloss="commandment" language="Aramaic" group="49899"/>
+                    <word part="1" trailer="" start_idx="189" end_idx="189" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49900"/>
+                    <word part="1" trailer=" " start_idx="190" end_idx="193" cons="&lt;LM&gt;" voc="&lt;LM&gt;" cons_utf8="עלמא" voc_utf8="עלמא" gloss="world, eternity" language="Aramaic" group="49900"/>
+                    <word part="1" trailer=" " start_idx="195" end_idx="198" cons="HDJN" voc="HDJN" cons_utf8="הדין" voc_utf8="הדין" gloss="palm leaf, this" language="Aramaic" group="49901"/>
+                    <word part="1" trailer="" start_idx="200" end_idx="200" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49902"/>
+                    <word part="1" trailer=" " start_idx="201" end_idx="203" cons="LJT" voc="LJT" cons_utf8="לית" voc_utf8="לית" gloss="there is/are not" language="Aramaic" group="49902"/>
+                    <word part="1" trailer=" " start_idx="205" end_idx="206" cons="LJ" voc="LJ" cons_utf8="לי" voc_utf8="לי" gloss="for, to" language="Aramaic" group="49903"/>
+                    <word part="1" trailer=" " start_idx="208" end_idx="211" cons="XWLQ" voc="XWLQ" cons_utf8="חולק" voc_utf8="חולק" language="Aramaic" group="49904"/>
+                    <word part="1" trailer="" start_idx="213" end_idx="213" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49905"/>
+                    <word part="1" trailer=" " start_idx="214" end_idx="217" cons="&lt;LM&gt;" voc="&lt;LM&gt;" cons_utf8="עלמא" voc_utf8="עלמא" gloss="world, eternity" language="Aramaic" group="49905"/>
+                    <word part="1" trailer="" start_idx="219" end_idx="219" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="49906"/>
+                    <word part="1" trailer=" " start_idx="220" end_idx="222" cons="&gt;TJ" voc="&gt;TJ" cons_utf8="אתי" voc_utf8="אתי" gloss="to come, to occur, to befall, to attack, to bring, to make befall, to be brought, to arrive" language="Aramaic" group="49906"/>
+                    <word part="1" trailer=" " start_idx="224" end_idx="225" cons="&gt;W" voc="&gt;W" cons_utf8="או" voc_utf8="או" gloss="or" language="Aramaic" group="49907"/>
+                    <word part="1" trailer=" " start_idx="227" end_idx="230" cons="DLM&gt;" voc="DLM&gt;" cons_utf8="דלמא" voc_utf8="דלמא" gloss="perhaps, lest" language="Aramaic" group="49908"/>
+                    <word part="1" trailer=" " start_idx="232" end_idx="233" cons="DJ" voc="DJ" cons_utf8="די" voc_utf8="די" gloss="which, who" language="Aramaic" group="49909"/>
+                    <word part="1" trailer=" " start_idx="235" end_idx="241" cons="J&gt;JZLWN" voc="J&gt;JZLWN" cons_utf8="יאיזלון" voc_utf8="יאיזלון" gloss="to go, to turn, to follow, to depart, to be destroyed, to be used up, to proceed, to behave, to be under the influence, to move along" language="Aramaic" group="49910"/>
+                    <word part="1" trailer="" start_idx="243" end_idx="247" cons="&gt;XJHW" voc="&gt;XJHW" cons_utf8="אחיהו" voc_utf8="אחיהו" gloss="brother" language="Aramaic" group="49911"/>
+                </segment>
+                <segment id="916790" start_idx="248" end_idx="248" type="addition" rank="11" segment="N" segment_utf8="ן">
+                    <word part="2" trailer=" " start_idx="248" end_idx="248" cons="N" voc="N" cons_utf8="ן" voc_utf8="ן" gloss="brother" language="Aramaic" group="49911"/>
+                </segment>
+                <segment id="916792" start_idx="250" end_idx="391" type="unmarked_text" rank="13" segment="WQRJBJHWN DQVJLJJ&gt; H&gt;LJJN DJNPLW QDMJ WJTNWN BKRKJHWN WBMDJNTHWN WJYVRPWN &lt;MHWN LJGJWNJN SGJN W&gt;TJJN &lt;LJJ &gt;WDLM&gt; DHWWH BJJDJN MYWWN QLJLN BZMN" segment_utf8="וקריביהון דקטילייא האליין דינפלו קדמי ויתנון בכרכיהון ובמדינתהון ויצטרפון עמהון ליגיונין סגין ואתיין עליי אודלמא דהווה ביידין מצוון קלילן בזמנ">
+                    <word part="1" trailer="" start_idx="250" end_idx="250" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49912"/>
+                    <word part="1" trailer=" " start_idx="251" end_idx="258" cons="QRJBJHWN" voc="QRJBJHWN" cons_utf8="קריביהון" voc_utf8="קריביהון" gloss="near" language="Aramaic" group="49912"/>
+                    <word part="1" trailer="" start_idx="260" end_idx="260" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="genitive particle, of" language="Aramaic" group="49913"/>
+                    <word part="1" trailer=" " start_idx="261" end_idx="267" cons="QVJLJJ&gt;" voc="QVJLJJ&gt;" cons_utf8="קטילייא" voc_utf8="קטילייא" gloss="killed, murdered" language="Aramaic" group="49913"/>
+                    <word part="1" trailer=" " start_idx="269" end_idx="274" cons="H&gt;LJJN" voc="H&gt;LJJN" cons_utf8="האליין" voc_utf8="האליין" gloss="these" language="Aramaic" group="49914"/>
+                    <word part="1" trailer="" start_idx="276" end_idx="277" cons="DJ" voc="DJ" cons_utf8="די" voc_utf8="די" gloss="which, who" language="Aramaic" group="49915"/>
+                    <word part="1" trailer=" " start_idx="278" end_idx="281" cons="NPLW" voc="NPLW" cons_utf8="נפלו" voc_utf8="נפלו" gloss="to embrace, to descend, to befall, to occur, to be given, to come into possession, to break out, to fall, to overwhelm, to prostrate, to throw down, to impose" language="Aramaic" group="49915"/>
+                    <word part="1" trailer=" " start_idx="283" end_idx="286" cons="QDMJ" voc="QDMJ" cons_utf8="קדמי" voc_utf8="קדמי" gloss="before" language="Aramaic" group="49916"/>
+                    <word part="1" trailer="" start_idx="288" end_idx="288" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49917"/>
+                    <word part="1" trailer=" " start_idx="289" end_idx="293" cons="JTNWN" voc="JTNWN" cons_utf8="יתנון" voc_utf8="יתנון" gloss="to sell, to exchange, to place, to punish, to allow, to grant, to give, to make into" language="Aramaic" group="49917"/>
+                    <word part="1" trailer="" start_idx="295" end_idx="295" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49918"/>
+                    <word part="1" trailer=" " start_idx="296" end_idx="302" cons="KRKJHWN" voc="KRKJHWN" cons_utf8="כרכיהון" voc_utf8="כרכיהון" gloss="enclosure, walled city" language="Aramaic" group="49918"/>
+                    <word part="1" trailer="" start_idx="304" end_idx="304" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49919"/>
+                    <word part="1" trailer="" start_idx="305" end_idx="305" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49919"/>
+                    <word part="1" trailer=" " start_idx="306" end_idx="313" cons="MDJNTHWN" voc="MDJNTHWN" cons_utf8="מדינתהון" voc_utf8="מדינתהון" gloss="capital city, province" language="Aramaic" group="49919"/>
+                    <word part="1" trailer="" start_idx="315" end_idx="315" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49920"/>
+                    <word part="1" trailer=" " start_idx="316" end_idx="322" cons="JYVRPWN" voc="JYVRPWN" cons_utf8="יצטרפון" voc_utf8="יצטרפון" gloss="to refine, to tighten, to be joined together" language="Aramaic" group="49920"/>
+                    <word part="1" trailer=" " start_idx="324" end_idx="328" cons="&lt;MHWN" voc="&lt;MHWN" cons_utf8="עמהון" voc_utf8="עמהון" gloss="with" language="Aramaic" group="49921"/>
+                    <word part="1" trailer=" " start_idx="330" end_idx="337" cons="LJGJWNJN" voc="LJGJWNJN" cons_utf8="ליגיונין" voc_utf8="ליגיונין" gloss="legion" language="Aramaic" group="49922"/>
+                    <word part="1" trailer=" " start_idx="339" end_idx="342" cons="SGJN" voc="SGJN" cons_utf8="סגין" voc_utf8="סגין" gloss="much, many" language="Aramaic" group="49923"/>
+                    <word part="1" trailer="" start_idx="344" end_idx="344" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49924"/>
+                    <word part="1" trailer=" " start_idx="345" end_idx="349" cons="&gt;TJJN" voc="&gt;TJJN" cons_utf8="אתיין" voc_utf8="אתיין" gloss="to come, to occur, to befall, to attack, to bring, to make befall, to be brought, to arrive" language="Aramaic" group="49924"/>
+                    <word part="1" trailer=" " start_idx="351" end_idx="354" cons="&lt;LJJ" voc="&lt;LJJ" cons_utf8="עליי" voc_utf8="עליי" gloss="to, upon, against" language="Aramaic" group="49925"/>
+                    <word part="1" trailer=" " start_idx="356" end_idx="361" cons="&gt;WDLM&gt;" voc="&gt;WDLM&gt;" cons_utf8="אודלמא" voc_utf8="אודלמא" gloss="perhaps, lest" language="Aramaic" group="49926"/>
+                    <word part="1" trailer="" start_idx="363" end_idx="363" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="49927"/>
+                    <word part="1" trailer=" " start_idx="364" end_idx="367" cons="HWWH" voc="HWWH" cons_utf8="הווה" voc_utf8="הווה" gloss="to be, to become" language="Aramaic" group="49927"/>
+                    <word part="1" trailer="" start_idx="369" end_idx="369" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49928"/>
+                    <word part="1" trailer=" " start_idx="370" end_idx="374" cons="JJDJN" voc="JJDJN" cons_utf8="יידין" voc_utf8="יידין" gloss="power, hand, arm, side" language="Aramaic" group="49928"/>
+                    <word part="1" trailer=" " start_idx="376" end_idx="380" cons="MYWWN" voc="MYWWN" cons_utf8="מצוון" voc_utf8="מצוון" gloss="commandment" language="Aramaic" group="49929"/>
+                    <word part="1" trailer=" " start_idx="382" end_idx="386" cons="QLJLN" voc="QLJLN" cons_utf8="קלילן" voc_utf8="קלילן" gloss="few, light, quick" language="Aramaic" group="49930"/>
+                    <word part="1" trailer="" start_idx="388" end_idx="388" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49931"/>
+                    <word part="1" trailer="" start_idx="389" end_idx="391" cons="ZMN" voc="ZMN" cons_utf8="זמנ" voc_utf8="זמנ" gloss="instance, set time" language="Aramaic" group="49931"/>
+                </segment>
+                <segment id="916793" start_idx="392" end_idx="392" type="broken_text" rank="14" segment="." segment_utf8=".">
+                    <word part="2" trailer=" " start_idx="392" end_idx="392" cons="." voc="." cons_utf8="." voc_utf8="." language="Aramaic" group="49931"/>
+                </segment>
+                <segment id="916795" start_idx="394" end_idx="431" type="unmarked_text" rank="16" segment="QDMJJ&gt; DJNPLW QDMJ W&gt;TQJJMJN &lt;LJ &gt;W DL" segment_utf8="קדמייא דינפלו קדמי ואתקיימין עלי או דל">
+                    <word part="1" trailer=" " start_idx="394" end_idx="399" cons="QDMJJ&gt;" voc="QDMJJ&gt;" cons_utf8="קדמייא" voc_utf8="קדמייא" gloss="first" language="Aramaic" group="49932"/>
+                    <word part="1" trailer="" start_idx="401" end_idx="402" cons="DJ" voc="DJ" cons_utf8="די" voc_utf8="די" gloss="which, who" language="Aramaic" group="49933"/>
+                    <word part="1" trailer=" " start_idx="403" end_idx="406" cons="NPLW" voc="NPLW" cons_utf8="נפלו" voc_utf8="נפלו" gloss="to embrace, to descend, to befall, to occur, to be given, to come into possession, to break out, to fall, to overwhelm, to prostrate, to throw down, to impose" language="Aramaic" group="49933"/>
+                    <word part="1" trailer=" " start_idx="408" end_idx="411" cons="QDMJ" voc="QDMJ" cons_utf8="קדמי" voc_utf8="קדמי" gloss="before" language="Aramaic" group="49934"/>
+                    <word part="1" trailer="" start_idx="413" end_idx="413" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49935"/>
+                    <word part="1" trailer=" " start_idx="414" end_idx="421" cons="&gt;TQJJMJN" voc="&gt;TQJJMJN" cons_utf8="אתקיימין" voc_utf8="אתקיימין" gloss="to be confirmed, to come true, to be preserved, to last, to live, to stay alive, to be valid, to be positioned, to be installed, to be erected, to rebuild, to rise, to stand" language="Aramaic" group="49935"/>
+                    <word part="1" trailer=" " start_idx="423" end_idx="425" cons="&lt;LJ" voc="&lt;LJ" cons_utf8="עלי" voc_utf8="עלי" gloss="to, upon, against" language="Aramaic" group="49936"/>
+                    <word part="1" trailer=" " start_idx="427" end_idx="428" cons="&gt;W" voc="&gt;W" cons_utf8="או" voc_utf8="או" gloss="or" language="Aramaic" group="49937"/>
+                    <word part="1" trailer="" start_idx="430" end_idx="431" cons="DL" voc="DL" cons_utf8="דל" voc_utf8="דל" gloss="perhaps, lest" language="Aramaic" group="49938"/>
+                </segment>
+                <segment id="916796" start_idx="432" end_idx="433" type="broken_text" rank="17" segment=".." segment_utf8="..">
+                    <word part="2" trailer=" " start_idx="432" end_idx="433" cons=".." voc=".." cons_utf8=".." voc_utf8=".." language="Aramaic" group="49938"/>
+                </segment>
+                <segment id="916799" start_idx="435" end_idx="437" type="addition" rank="20" segment="DL&gt;" segment_utf8="דלא">
+                    <word part="1" trailer="" start_idx="435" end_idx="435" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="49939"/>
+                    <word part="1" trailer=" " start_idx="436" end_idx="437" cons="L&gt;" voc="L&gt;" cons_utf8="לא" voc_utf8="לא" gloss="not, no" language="Aramaic" group="49939"/>
+                </segment>
+                <segment id="916802" start_idx="439" end_idx="439" type="broken_text" rank="23" segment="." segment_utf8=".">
+                    <word part="1" trailer="" start_idx="439" end_idx="439" cons="." voc="." cons_utf8="." voc_utf8="." language="Aramaic" group="49940"/>
+                </segment>
+                <segment id="916804" start_idx="440" end_idx="484" type="unmarked_text" rank="25" segment="CTKX BJJDJ BZMN&gt; TNJJN&gt; WJTXLL BJ CM CMJJ&gt; BG" segment_utf8="שׁתכח ביידי בזמנא תניינא ויתחלל בי שׁם שׁמייא בג">
+                    <word part="2" trailer=" " start_idx="440" end_idx="443" cons="CTKX" voc="CTKX" cons_utf8="שׁתכח" voc_utf8="שׁתכח" gloss="to find, to be capable, to be found" language="Aramaic" group="49940"/>
+                    <word part="1" trailer="" start_idx="445" end_idx="445" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49941"/>
+                    <word part="1" trailer=" " start_idx="446" end_idx="449" cons="JJDJ" voc="JJDJ" cons_utf8="יידי" voc_utf8="יידי" gloss="power, hand, arm, side" language="Aramaic" group="49941"/>
+                    <word part="1" trailer="" start_idx="451" end_idx="451" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49942"/>
+                    <word part="1" trailer=" " start_idx="452" end_idx="455" cons="ZMN&gt;" voc="ZMN&gt;" cons_utf8="זמנא" voc_utf8="זמנא" gloss="instance, set time" language="Aramaic" group="49942"/>
+                    <word part="1" trailer=" " start_idx="457" end_idx="462" cons="TNJJN&gt;" voc="TNJJN&gt;" cons_utf8="תניינא" voc_utf8="תניינא" gloss="repetition, second" language="Aramaic" group="49943"/>
+                    <word part="1" trailer="" start_idx="464" end_idx="464" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49944"/>
+                    <word part="1" trailer=" " start_idx="465" end_idx="469" cons="JTXLL" voc="JTXLL" cons_utf8="יתחלל" voc_utf8="יתחלל" gloss="D: to desecrate, desanctify | G: to desecrate, desanctify, to become profane" language="Aramaic" group="49944"/>
+                    <word part="1" trailer=" " start_idx="471" end_idx="472" cons="BJ" voc="BJ" cons_utf8="בי" voc_utf8="בי" gloss="with, in" language="Aramaic" group="49945"/>
+                    <word part="1" trailer=" " start_idx="474" end_idx="475" cons="CM" voc="CM" cons_utf8="שׁם" voc_utf8="שׁם" gloss="name" language="Aramaic" group="49946"/>
+                    <word part="1" trailer=" " start_idx="477" end_idx="481" cons="CMJJ&gt;" voc="CMJJ&gt;" cons_utf8="שׁמייא" voc_utf8="שׁמייא" gloss="heaven, firmament" language="Aramaic" group="49947"/>
+                    <word part="1" trailer="" start_idx="483" end_idx="484" cons="BG" voc="BG" cons_utf8="בג" voc_utf8="בג" language="Aramaic" group="49948"/>
+                </segment>
+                <segment id="916805" start_idx="485" end_idx="486" type="broken_text" rank="26" segment=".." segment_utf8="..">
+                    <word part="2" trailer=" " start_idx="485" end_idx="486" cons=".." voc=".." cons_utf8=".." voc_utf8=".." language="Aramaic" group="49948"/>
+                </segment>
+                <segment id="916807" start_idx="488" end_idx="632" type="unmarked_text" rank="28" segment="KDJN HWWH PTGM DNBW MN QDM &gt;DNJ &lt;L &gt;BRM YDJQJ&gt; LMJMR L&gt; TDXWL &gt;BRM &gt;P &lt;L GB DMTKNCJN &lt;LJK LJGJWNJN SGJN W&gt;TJJN &lt;LJJK MJMRJ TRJS LK B&lt;LM&gt; HDJN WMG" segment_utf8="כדין הווה פתגם דנבו מן קדם אדני על אברם צדיקיא למימר לא תדחול אברם אף על גב דמתכנשׁין עליך ליגיונין סגין ואתיין עלייך מימרי תריס לך בעלמא הדין ומג">
+                    <word part="1" trailer=" " start_idx="488" end_idx="491" cons="KDJN" voc="KDJN" cons_utf8="כדין" voc_utf8="כדין" gloss="thusly, so" language="Aramaic" group="49949"/>
+                    <word part="1" trailer=" " start_idx="493" end_idx="496" cons="HWWH" voc="HWWH" cons_utf8="הווה" voc_utf8="הווה" gloss="to be, to become" language="Aramaic" group="49950"/>
+                    <word part="1" trailer=" " start_idx="498" end_idx="501" cons="PTGM" voc="PTGM" cons_utf8="פתגם" voc_utf8="פתגם" gloss="matter, statement" language="Aramaic" group="49951"/>
+                    <word part="1" trailer="" start_idx="503" end_idx="503" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="genitive particle, of" language="Aramaic" group="49952"/>
+                    <word part="1" trailer=" " start_idx="504" end_idx="506" cons="NBW" voc="NBW" cons_utf8="נבו" voc_utf8="נבו" gloss="prophecy" language="Aramaic" group="49952"/>
+                    <word part="1" trailer=" " start_idx="508" end_idx="509" cons="MN" voc="MN" cons_utf8="מן" voc_utf8="מן" gloss="from" language="Aramaic" group="49953"/>
+                    <word part="1" trailer=" " start_idx="511" end_idx="513" cons="QDM" voc="QDM" cons_utf8="קדם" voc_utf8="קדם" gloss="before" language="Aramaic" group="49953"/>
+                    <word part="1" trailer=" " start_idx="515" end_idx="518" cons="&gt;DNJ" voc="&gt;DNJ" cons_utf8="אדני" voc_utf8="אדני" language="Aramaic" group="49954"/>
+                    <word part="1" trailer=" " start_idx="520" end_idx="521" cons="&lt;L" voc="&lt;L" cons_utf8="על" voc_utf8="על" gloss="to, upon, against" language="Aramaic" group="49955"/>
+                    <word part="1" trailer=" " start_idx="523" end_idx="526" cons="&gt;BRM" voc="&gt;BRM" cons_utf8="אברם" voc_utf8="אברם" language="Aramaic" group="49956"/>
+                    <word part="1" trailer=" " start_idx="528" end_idx="533" cons="YDJQJ&gt;" voc="YDJQJ&gt;" cons_utf8="צדיקיא" voc_utf8="צדיקיא" gloss="righteous, righteous person" language="Aramaic" group="49957"/>
+                    <word part="1" trailer="" start_idx="535" end_idx="535" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="49958"/>
+                    <word part="1" trailer=" " start_idx="536" end_idx="539" cons="MJMR" voc="MJMR" cons_utf8="מימר" voc_utf8="מימר" gloss="to say, command, speak" language="Aramaic" group="49958"/>
+                    <word part="1" trailer=" " start_idx="541" end_idx="542" cons="L&gt;" voc="L&gt;" cons_utf8="לא" voc_utf8="לא" gloss="not, no" language="Aramaic" group="49959"/>
+                    <word part="1" trailer=" " start_idx="544" end_idx="548" cons="TDXWL" voc="TDXWL" cons_utf8="תדחול" voc_utf8="תדחול" gloss="to fear, to be afraid, to worship, to believe in a god" language="Aramaic" group="49960"/>
+                    <word part="1" trailer=" " start_idx="550" end_idx="553" cons="&gt;BRM" voc="&gt;BRM" cons_utf8="אברם" voc_utf8="אברם" language="Aramaic" group="49961"/>
+                    <word part="1" trailer=" " start_idx="555" end_idx="556" cons="&gt;P" voc="&gt;P" cons_utf8="אף" voc_utf8="אף" gloss="even, also" language="Aramaic" group="49962"/>
+                    <word part="1" trailer=" " start_idx="558" end_idx="559" cons="&lt;L" voc="&lt;L" cons_utf8="על" voc_utf8="על" gloss="upon" language="Aramaic" group="49962"/>
+                    <word part="1" trailer=" " start_idx="561" end_idx="562" cons="GB" voc="GB" cons_utf8="גב" voc_utf8="גב" gloss="upon" language="Aramaic" group="49962"/>
+                    <word part="1" trailer="" start_idx="564" end_idx="564" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="49963"/>
+                    <word part="1" trailer=" " start_idx="565" end_idx="571" cons="MTKNCJN" voc="MTKNCJN" cons_utf8="מתכנשׁין" voc_utf8="מתכנשׁין" gloss="to gather, sweep up, to die" language="Aramaic" group="49963"/>
+                    <word part="1" trailer=" " start_idx="573" end_idx="576" cons="&lt;LJK" voc="&lt;LJK" cons_utf8="עליך" voc_utf8="עליך" gloss="to, upon, against" language="Aramaic" group="49964"/>
+                    <word part="1" trailer=" " start_idx="578" end_idx="585" cons="LJGJWNJN" voc="LJGJWNJN" cons_utf8="ליגיונין" voc_utf8="ליגיונין" gloss="legion" language="Aramaic" group="49965"/>
+                    <word part="1" trailer=" " start_idx="587" end_idx="590" cons="SGJN" voc="SGJN" cons_utf8="סגין" voc_utf8="סגין" gloss="much, many" language="Aramaic" group="49966"/>
+                    <word part="1" trailer="" start_idx="592" end_idx="592" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49967"/>
+                    <word part="1" trailer=" " start_idx="593" end_idx="597" cons="&gt;TJJN" voc="&gt;TJJN" cons_utf8="אתיין" voc_utf8="אתיין" gloss="to come, to occur, to befall, to attack, to bring, to make befall, to be brought, to arrive" language="Aramaic" group="49967"/>
+                    <word part="1" trailer=" " start_idx="599" end_idx="603" cons="&lt;LJJK" voc="&lt;LJJK" cons_utf8="עלייך" voc_utf8="עלייך" gloss="to, upon, against" language="Aramaic" group="49968"/>
+                    <word part="1" trailer=" " start_idx="605" end_idx="609" cons="MJMRJ" voc="MJMRJ" cons_utf8="מימרי" voc_utf8="מימרי" gloss="speech" language="Aramaic" group="49969"/>
+                    <word part="1" trailer=" " start_idx="611" end_idx="614" cons="TRJS" voc="TRJS" cons_utf8="תריס" voc_utf8="תריס" language="Aramaic" group="49970"/>
+                    <word part="1" trailer=" " start_idx="616" end_idx="617" cons="LK" voc="LK" cons_utf8="לך" voc_utf8="לך" gloss="for, to" language="Aramaic" group="49971"/>
+                    <word part="1" trailer="" start_idx="619" end_idx="619" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49972"/>
+                    <word part="1" trailer=" " start_idx="620" end_idx="623" cons="&lt;LM&gt;" voc="&lt;LM&gt;" cons_utf8="עלמא" voc_utf8="עלמא" gloss="world, eternity" language="Aramaic" group="49972"/>
+                    <word part="1" trailer=" " start_idx="625" end_idx="628" cons="HDJN" voc="HDJN" cons_utf8="הדין" voc_utf8="הדין" gloss="palm leaf, this" language="Aramaic" group="49973"/>
+                    <word part="1" trailer="" start_idx="630" end_idx="630" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49974"/>
+                    <word part="1" trailer="" start_idx="631" end_idx="632" cons="MG" voc="MG" cons_utf8="מג" voc_utf8="מג" gloss="to protect, shelter, a/ to protect" language="Aramaic" group="49974"/>
+                </segment>
+                <segment id="916808" start_idx="633" end_idx="633" type="broken_text" rank="29" segment="." segment_utf8=".">
+                    <word part="2" trailer=" " start_idx="633" end_idx="633" cons="." voc="." cons_utf8="." voc_utf8="." language="Aramaic" group="49974"/>
+                </segment>
+                <segment id="916810" start_idx="635" end_idx="680" type="unmarked_text" rank="31" segment="&lt;LJK L&lt;LM&gt; D&gt;TJ &gt;P &lt;L GB DJ MSRJT B&lt;LJ DBBJK B" segment_utf8="עליך לעלמא דאתי אף על גב די מסרית בעלי דבביך ב">
+                    <word part="1" trailer=" " start_idx="635" end_idx="638" cons="&lt;LJK" voc="&lt;LJK" cons_utf8="עליך" voc_utf8="עליך" gloss="to, upon, against" language="Aramaic" group="49975"/>
+                    <word part="1" trailer="" start_idx="640" end_idx="640" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="49976"/>
+                    <word part="1" trailer=" " start_idx="641" end_idx="644" cons="&lt;LM&gt;" voc="&lt;LM&gt;" cons_utf8="עלמא" voc_utf8="עלמא" gloss="world, eternity" language="Aramaic" group="49976"/>
+                    <word part="1" trailer="" start_idx="646" end_idx="646" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="49977"/>
+                    <word part="1" trailer=" " start_idx="647" end_idx="649" cons="&gt;TJ" voc="&gt;TJ" cons_utf8="אתי" voc_utf8="אתי" gloss="to come, to occur, to befall, to attack, to bring, to make befall, to be brought, to arrive" language="Aramaic" group="49977"/>
+                    <word part="1" trailer=" " start_idx="651" end_idx="652" cons="&gt;P" voc="&gt;P" cons_utf8="אף" voc_utf8="אף" gloss="even, also" language="Aramaic" group="49978"/>
+                    <word part="1" trailer=" " start_idx="654" end_idx="655" cons="&lt;L" voc="&lt;L" cons_utf8="על" voc_utf8="על" gloss="upon" language="Aramaic" group="49978"/>
+                    <word part="1" trailer=" " start_idx="657" end_idx="658" cons="GB" voc="GB" cons_utf8="גב" voc_utf8="גב" gloss="upon" language="Aramaic" group="49978"/>
+                    <word part="1" trailer=" " start_idx="660" end_idx="661" cons="DJ" voc="DJ" cons_utf8="די" voc_utf8="די" gloss="which, who" language="Aramaic" group="49979"/>
+                    <word part="1" trailer=" " start_idx="663" end_idx="667" cons="MSRJT" voc="MSRJT" cons_utf8="מסרית" voc_utf8="מסרית" gloss="to hand over" language="Aramaic" group="49980"/>
+                    <word part="1" trailer=" " start_idx="669" end_idx="672" cons="B&lt;LJ" voc="B&lt;LJ" cons_utf8="בעלי" voc_utf8="בעלי" gloss="master, husband, lord" language="Aramaic" group="49981"/>
+                    <word part="1" trailer=" " start_idx="674" end_idx="678" cons="DBBJK" voc="DBBJK" cons_utf8="דבביך" voc_utf8="דבביך" gloss="master, husband, lord" language="Aramaic" group="49981"/>
+                    <word part="1" trailer="" start_idx="680" end_idx="680" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49982"/>
+                </segment>
+                <segment id="916811" start_idx="681" end_idx="683" type="broken_text" rank="32" segment="..." segment_utf8="...">
+                    <word part="1" trailer="" start_idx="681" end_idx="683" cons="..." voc="..." cons_utf8="..." voc_utf8="..." language="Aramaic" group="49982"/>
+                </segment>
+                <segment id="916813" start_idx="684" end_idx="733" type="unmarked_text" rank="34" segment="JK B&lt;LM&gt; HDJN &gt;GR &lt;BDJK VBJJ&gt; MTQNJN LK L&lt;LM&gt; D&gt;TJ" segment_utf8="יך בעלמא הדין אגר עבדיך טבייא מתקנין לך לעלמא דאתי">
+                    <word part="2" trailer=" " start_idx="684" end_idx="685" cons="JK" voc="JK" cons_utf8="יך" voc_utf8="יך" gloss="power, hand, arm, side" language="Aramaic" group="49982"/>
+                    <word part="1" trailer="" start_idx="687" end_idx="687" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49983"/>
+                    <word part="1" trailer=" " start_idx="688" end_idx="691" cons="&lt;LM&gt;" voc="&lt;LM&gt;" cons_utf8="עלמא" voc_utf8="עלמא" gloss="world, eternity" language="Aramaic" group="49983"/>
+                    <word part="1" trailer=" " start_idx="693" end_idx="696" cons="HDJN" voc="HDJN" cons_utf8="הדין" voc_utf8="הדין" gloss="palm leaf, this" language="Aramaic" group="49984"/>
+                    <word part="1" trailer=" " start_idx="698" end_idx="700" cons="&gt;GR" voc="&gt;GR" cons_utf8="אגר" voc_utf8="אגר" gloss="wages, hire" language="Aramaic" group="49985"/>
+                    <word part="1" trailer=" " start_idx="702" end_idx="706" cons="&lt;BDJK" voc="&lt;BDJK" cons_utf8="עבדיך" voc_utf8="עבדיך" gloss="deed, act" language="Aramaic" group="49986"/>
+                    <word part="1" trailer=" " start_idx="708" end_idx="712" cons="VBJJ&gt;" voc="VBJJ&gt;" cons_utf8="טבייא" voc_utf8="טבייא" gloss="good, proper, appropriate" language="Aramaic" group="49987"/>
+                    <word part="1" trailer=" " start_idx="714" end_idx="719" cons="MTQNJN" voc="MTQNJN" cons_utf8="מתקנין" voc_utf8="מתקנין" gloss="to establish, to fix, to ordain, to repair, to prepare, to act properly, to be adorned, to outfit oneself, to be stable, to be corrected, to be proper" language="Aramaic" group="49988"/>
+                    <word part="1" trailer=" " start_idx="721" end_idx="722" cons="LK" voc="LK" cons_utf8="לך" voc_utf8="לך" gloss="for, to" language="Aramaic" group="49989"/>
+                    <word part="1" trailer="" start_idx="724" end_idx="724" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="49990"/>
+                    <word part="1" trailer=" " start_idx="725" end_idx="728" cons="&lt;LM&gt;" voc="&lt;LM&gt;" cons_utf8="עלמא" voc_utf8="עלמא" gloss="world, eternity" language="Aramaic" group="49990"/>
+                    <word part="1" trailer="" start_idx="730" end_idx="730" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="49991"/>
+                    <word part="1" trailer="" start_idx="731" end_idx="733" cons="&gt;TJ" voc="&gt;TJ" cons_utf8="אתי" voc_utf8="אתי" gloss="to come, to occur, to befall, to attack, to bring, to make befall, to be brought, to arrive" language="Aramaic" group="49991"/>
+                </segment>
+            </verse>
+            <verse verse="2" line="W&gt;MR &gt;BRM BB&lt;W BRXMJN MN QDMK SGJN JHBT LJ WSGJN &gt;JT QDMJK LMTN LJ WM&gt; HNJJH LJ W&gt;N&gt; NPJQ MJ GW &lt;LM&gt; RJQN DL&gt; BNJN W&gt;LJ&lt;ZR" line_utf8="ואמר אברם בבעו ברחמין מן קדמך סגין יהבת לי וסגין אית קדמיך למתן לי ומא הנייה לי ואנא נפיק מי גו עלמא ריקן דלא בנין ואליעזר">
+                <segment id="916814" start_idx="1" end_idx="122" type="unmarked_text" rank="1" segment="W&gt;MR &gt;BRM BB&lt;W BRXMJN MN QDMK SGJN JHBT LJ WSGJN &gt;JT QDMJK LMTN LJ WM&gt; HNJJH LJ W&gt;N&gt; NPJQ MJ GW &lt;LM&gt; RJQN DL&gt; BNJN W&gt;LJ&lt;ZR" segment_utf8="ואמר אברם בבעו ברחמין מן קדמך סגין יהבת לי וסגין אית קדמיך למתן לי ומא הנייה לי ואנא נפיק מי גו עלמא ריקן דלא בנין ואליעזר">
+                    <word part="1" trailer="" start_idx="1" end_idx="1" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="49992"/>
+                    <word part="1" trailer=" " start_idx="2" end_idx="4" cons="&gt;MR" voc="&gt;MR" cons_utf8="אמר" voc_utf8="אמר" gloss="to say, command, speak" language="Aramaic" group="49992"/>
+                    <word part="1" trailer=" " start_idx="6" end_idx="9" cons="&gt;BRM" voc="&gt;BRM" cons_utf8="אברם" voc_utf8="אברם" language="Aramaic" group="49993"/>
+                    <word part="1" trailer=" " start_idx="11" end_idx="14" cons="BB&lt;W" voc="BB&lt;W" cons_utf8="בבעו" voc_utf8="בבעו" gloss="please" language="Aramaic" group="49994"/>
+                    <word part="1" trailer="" start_idx="16" end_idx="16" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="49995"/>
+                    <word part="1" trailer=" " start_idx="17" end_idx="21" cons="RXMJN" voc="RXMJN" cons_utf8="רחמין" voc_utf8="רחמין" gloss="prayer, mercy" language="Aramaic" group="49995"/>
+                    <word part="1" trailer=" " start_idx="23" end_idx="24" cons="MN" voc="MN" cons_utf8="מן" voc_utf8="מן" gloss="from" language="Aramaic" group="49996"/>
+                    <word part="1" trailer=" " start_idx="26" end_idx="29" cons="QDMK" voc="QDMK" cons_utf8="קדמך" voc_utf8="קדמך" language="Aramaic" group="49997"/>
+                    <word part="1" trailer=" " start_idx="31" end_idx="34" cons="SGJN" voc="SGJN" cons_utf8="סגין" voc_utf8="סגין" gloss="much, many" language="Aramaic" group="49998"/>
+                    <word part="1" trailer=" " start_idx="36" end_idx="39" cons="JHBT" voc="JHBT" cons_utf8="יהבת" voc_utf8="יהבת" gloss="to give" language="Aramaic" group="49999"/>
+                    <word part="1" trailer=" " start_idx="41" end_idx="42" cons="LJ" voc="LJ" cons_utf8="לי" voc_utf8="לי" gloss="for, to" language="Aramaic" group="50000"/>
+                    <word part="1" trailer="" start_idx="44" end_idx="44" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="50001"/>
+                    <word part="1" trailer=" " start_idx="45" end_idx="48" cons="SGJN" voc="SGJN" cons_utf8="סגין" voc_utf8="סגין" gloss="much, many" language="Aramaic" group="50001"/>
+                    <word part="1" trailer=" " start_idx="50" end_idx="52" cons="&gt;JT" voc="&gt;JT" cons_utf8="אית" voc_utf8="אית" gloss="particle of existence" language="Aramaic" group="50002"/>
+                    <word part="1" trailer=" " start_idx="54" end_idx="58" cons="QDMJK" voc="QDMJK" cons_utf8="קדמיך" voc_utf8="קדמיך" gloss="before" language="Aramaic" group="50003"/>
+                    <word part="1" trailer="" start_idx="60" end_idx="60" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="50004"/>
+                    <word part="1" trailer=" " start_idx="61" end_idx="63" cons="MTN" voc="MTN" cons_utf8="מתן" voc_utf8="מתן" gloss="to sell, to exchange, to place, to punish, to allow, to grant, to give, to make into" language="Aramaic" group="50004"/>
+                    <word part="1" trailer=" " start_idx="65" end_idx="66" cons="LJ" voc="LJ" cons_utf8="לי" voc_utf8="לי" gloss="for, to" language="Aramaic" group="50005"/>
+                    <word part="1" trailer="" start_idx="68" end_idx="68" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="50006"/>
+                    <word part="1" trailer=" " start_idx="69" end_idx="70" cons="M&gt;" voc="M&gt;" cons_utf8="מא" voc_utf8="מא" gloss="what?" language="Aramaic" group="50006"/>
+                    <word part="1" trailer=" " start_idx="72" end_idx="76" cons="HNJJH" voc="HNJJH" cons_utf8="הנייה" voc_utf8="הנייה" gloss="benefit" language="Aramaic" group="50007"/>
+                    <word part="1" trailer=" " start_idx="78" end_idx="79" cons="LJ" voc="LJ" cons_utf8="לי" voc_utf8="לי" gloss="for, to" language="Aramaic" group="50008"/>
+                    <word part="1" trailer="" start_idx="81" end_idx="81" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="50009"/>
+                    <word part="1" trailer=" " start_idx="82" end_idx="84" cons="&gt;N&gt;" voc="&gt;N&gt;" cons_utf8="אנא" voc_utf8="אנא" gloss="to lust after, I" language="Aramaic" group="50009"/>
+                    <word part="1" trailer=" " start_idx="86" end_idx="89" cons="NPJQ" voc="NPJQ" cons_utf8="נפיק" voc_utf8="נפיק" gloss="to go out, to come out, to leave, to protrude, to appear, to rise, to descend, to issue, to be published, to spread, to turn into, to end up, to be consumed, to be similar, to be appropriate, to bring forth, to produce, to remove, to expel, to expend, to report, to be taken out" language="Aramaic" group="50010"/>
+                    <word part="1" trailer="" start_idx="91" end_idx="91" cons="M" voc="M" cons_utf8="מ" voc_utf8="מ" gloss="from" language="Aramaic" group="50011"/>
+                    <word part="1" trailer=" " start_idx="92" end_idx="92" cons="J" voc="J" cons_utf8="י" voc_utf8="י" gloss="within, inside" language="Aramaic" group="50011"/>
+                    <word part="1" trailer=" " start_idx="94" end_idx="95" cons="GW" voc="GW" cons_utf8="גו" voc_utf8="גו" gloss="within, inside" language="Aramaic" group="50011"/>
+                    <word part="1" trailer=" " start_idx="97" end_idx="100" cons="&lt;LM&gt;" voc="&lt;LM&gt;" cons_utf8="עלמא" voc_utf8="עלמא" gloss="world, eternity" language="Aramaic" group="50012"/>
+                    <word part="1" trailer=" " start_idx="102" end_idx="105" cons="RJQN" voc="RJQN" cons_utf8="ריקן" voc_utf8="ריקן" gloss="empty" language="Aramaic" group="50013"/>
+                    <word part="1" trailer="" start_idx="107" end_idx="107" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="50014"/>
+                    <word part="1" trailer=" " start_idx="108" end_idx="109" cons="L&gt;" voc="L&gt;" cons_utf8="לא" voc_utf8="לא" gloss="not, no" language="Aramaic" group="50014"/>
+                    <word part="1" trailer=" " start_idx="111" end_idx="114" cons="BNJN" voc="BNJN" cons_utf8="בנין" voc_utf8="בנין" gloss="son" language="Aramaic" group="50015"/>
+                    <word part="1" trailer="" start_idx="116" end_idx="116" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="50016"/>
+                    <word part="1" trailer="" start_idx="117" end_idx="122" cons="&gt;LJ&lt;ZR" voc="&gt;LJ&lt;ZR" cons_utf8="אליעזר" voc_utf8="אליעזר" language="Aramaic" group="50016"/>
+                </segment>
+            </verse>
+            <verse verse="4" line="BR BJ... D&lt;L ..WJ &gt;T&lt;BJD LJ NJSJN BDRMSQ WJRJT JTJ ..&gt; PTGM DNBW MN QDM &gt;DNJ &lt;L &gt;BRM YDJQ&gt; LMJMR .. ..RT JTK DJ. &gt;RWM &gt;JL&gt;HN DNPJQ MN M&lt;JK HW&gt; JJR." line_utf8="בר בי... דעל ..וי אתעביד לי ניסין בדרמסק וירית יתי ..א פתגם דנבו מן קדם אדני על אברם צדיקא למימר .. ..רת יתך די. ארום אילאהן דנפיק מן מעיך הוא ייר.">
+                <segment id="916815" start_idx="1" end_idx="5" type="unmarked_text" rank="1" segment="BR BJ" segment_utf8="בר בי">
+                    <word part="1" trailer=" " start_idx="1" end_idx="2" cons="BR" voc="BR" cons_utf8="בר" voc_utf8="בר" gloss="son" language="Aramaic" group="50017"/>
+                    <word part="1" trailer="" start_idx="4" end_idx="5" cons="BJ" voc="BJ" cons_utf8="בי" voc_utf8="בי" gloss="building for dwelling, house, structure, place" language="Aramaic" group="50018"/>
+                </segment>
+                <segment id="916816" start_idx="6" end_idx="8" type="broken_text" rank="2" segment="..." segment_utf8="...">
+                    <word part="2" trailer=" " start_idx="6" end_idx="8" cons="..." voc="..." cons_utf8="..." voc_utf8="..." language="Aramaic" group="50018"/>
+                </segment>
+                <segment id="916818" start_idx="10" end_idx="12" type="unmarked_text" rank="4" segment="D&lt;L" segment_utf8="דעל">
+                    <word part="1" trailer="" start_idx="10" end_idx="10" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="50019"/>
+                    <word part="1" trailer=" " start_idx="11" end_idx="12" cons="&lt;L" voc="&lt;L" cons_utf8="על" voc_utf8="על" gloss="to, upon, against" language="Aramaic" group="50019"/>
+                </segment>
+                <segment id="916819" start_idx="14" end_idx="15" type="broken_text" rank="5" segment=".." segment_utf8="..">
+                    <word part="1" trailer="" start_idx="14" end_idx="15" cons=".." voc=".." cons_utf8=".." voc_utf8=".." language="Aramaic" group="50019"/>
+                </segment>
+                <segment id="916821" start_idx="16" end_idx="50" type="unmarked_text" rank="7" segment="WJ &gt;T&lt;BJD LJ NJSJN BDRMSQ WJRJT JTJ" segment_utf8="וי אתעביד לי ניסין בדרמסק וירית יתי">
+                    <word part="2" trailer=" " start_idx="16" end_idx="17" cons="WJ" voc="WJ" cons_utf8="וי" voc_utf8="וי" gloss="power, hand, arm, side" language="Aramaic" group="50019"/>
+                    <word part="1" trailer=" " start_idx="19" end_idx="24" cons="&gt;T&lt;BJD" voc="&gt;T&lt;BJD" cons_utf8="אתעביד" voc_utf8="אתעביד" gloss="to be done, to become, to turn into, to make oneself into, to make, to act, to do" language="Aramaic" group="50020"/>
+                    <word part="1" trailer=" " start_idx="26" end_idx="27" cons="LJ" voc="LJ" cons_utf8="לי" voc_utf8="לי" gloss="for, to" language="Aramaic" group="50021"/>
+                    <word part="1" trailer=" " start_idx="29" end_idx="33" cons="NJSJN" voc="NJSJN" cons_utf8="ניסין" voc_utf8="ניסין" gloss="miracle" language="Aramaic" group="50022"/>
+                    <word part="1" trailer="" start_idx="35" end_idx="35" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="50023"/>
+                    <word part="1" trailer=" " start_idx="36" end_idx="40" cons="DRMSQ" voc="DRMSQ" cons_utf8="דרמסק" voc_utf8="דרמסק" language="Aramaic" group="50023"/>
+                    <word part="1" trailer="" start_idx="42" end_idx="42" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="50024"/>
+                    <word part="1" trailer=" " start_idx="43" end_idx="46" cons="JRJT" voc="JRJT" cons_utf8="ירית" voc_utf8="ירית" gloss="to be heir, to inherit" language="Aramaic" group="50024"/>
+                    <word part="1" trailer=" " start_idx="48" end_idx="50" cons="JTJ" voc="JTJ" cons_utf8="יתי" voc_utf8="יתי" gloss="accusative particle" language="Aramaic" group="50025"/>
+                </segment>
+                <segment id="916822" start_idx="52" end_idx="53" type="broken_text" rank="8" segment=".." segment_utf8="..">
+                    <word part="1" trailer="" start_idx="52" end_idx="52" cons="." voc="." cons_utf8="." voc_utf8="." language="Aramaic" group="50026"/>
+                    <word part="1" trailer="" start_idx="53" end_idx="53" cons="." voc="." cons_utf8="." voc_utf8="." language="Aramaic" group="50026"/>
+                </segment>
+                <segment id="916824" start_idx="54" end_idx="96" type="unmarked_text" rank="10" segment="&gt; PTGM DNBW MN QDM &gt;DNJ &lt;L &gt;BRM YDJQ&gt; LMJMR" segment_utf8="א פתגם דנבו מן קדם אדני על אברם צדיקא למימר">
+                    <word part="2" trailer=" " start_idx="54" end_idx="54" cons="&gt;" voc="&gt;" cons_utf8="א" voc_utf8="א" gloss="here, here! look" language="Aramaic" group="50026"/>
+                    <word part="1" trailer=" " start_idx="56" end_idx="59" cons="PTGM" voc="PTGM" cons_utf8="פתגם" voc_utf8="פתגם" gloss="matter, statement" language="Aramaic" group="50027"/>
+                    <word part="1" trailer="" start_idx="61" end_idx="61" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="genitive particle, of" language="Aramaic" group="50028"/>
+                    <word part="1" trailer=" " start_idx="62" end_idx="64" cons="NBW" voc="NBW" cons_utf8="נבו" voc_utf8="נבו" gloss="prophecy" language="Aramaic" group="50028"/>
+                    <word part="1" trailer=" " start_idx="66" end_idx="67" cons="MN" voc="MN" cons_utf8="מן" voc_utf8="מן" gloss="from" language="Aramaic" group="50029"/>
+                    <word part="1" trailer=" " start_idx="69" end_idx="71" cons="QDM" voc="QDM" cons_utf8="קדם" voc_utf8="קדם" gloss="before" language="Aramaic" group="50029"/>
+                    <word part="1" trailer=" " start_idx="73" end_idx="76" cons="&gt;DNJ" voc="&gt;DNJ" cons_utf8="אדני" voc_utf8="אדני" language="Aramaic" group="50030"/>
+                    <word part="1" trailer=" " start_idx="78" end_idx="79" cons="&lt;L" voc="&lt;L" cons_utf8="על" voc_utf8="על" gloss="to, upon, against" language="Aramaic" group="50031"/>
+                    <word part="1" trailer=" " start_idx="81" end_idx="84" cons="&gt;BRM" voc="&gt;BRM" cons_utf8="אברם" voc_utf8="אברם" language="Aramaic" group="50032"/>
+                    <word part="1" trailer=" " start_idx="86" end_idx="90" cons="YDJQ&gt;" voc="YDJQ&gt;" cons_utf8="צדיקא" voc_utf8="צדיקא" gloss="righteous, righteous person" language="Aramaic" group="50033"/>
+                    <word part="1" trailer="" start_idx="92" end_idx="92" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="50034"/>
+                    <word part="1" trailer=" " start_idx="93" end_idx="96" cons="MJMR" voc="MJMR" cons_utf8="מימר" voc_utf8="מימר" gloss="to say, command, speak" language="Aramaic" group="50034"/>
+                </segment>
+                <segment id="916825" start_idx="98" end_idx="102" type="broken_text" rank="11" segment=".. .." segment_utf8=".. ..">
+                    <word part="1" trailer=" " start_idx="98" end_idx="99" cons=".." voc=".." cons_utf8=".." voc_utf8=".." language="Aramaic" group="50035"/>
+                    <word part="1" trailer="" start_idx="101" end_idx="102" cons=".." voc=".." cons_utf8=".." voc_utf8=".." language="Aramaic" group="50036"/>
+                </segment>
+                <segment id="916827" start_idx="103" end_idx="111" type="unmarked_text" rank="13" segment="RT JTK DJ" segment_utf8="רת יתך די">
+                    <word part="2" trailer=" " start_idx="103" end_idx="104" cons="RT" voc="RT" cons_utf8="רת" voc_utf8="רת" gloss="to be heir, to inherit" language="Aramaic" group="50036"/>
+                    <word part="1" trailer=" " start_idx="106" end_idx="108" cons="JTK" voc="JTK" cons_utf8="יתך" voc_utf8="יתך" gloss="accusative particle" language="Aramaic" group="50037"/>
+                    <word part="1" trailer="" start_idx="110" end_idx="110" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="if" language="Aramaic" group="50038"/>
+                    <word part="1" trailer="" start_idx="111" end_idx="111" cons="J" voc="J" cons_utf8="י" voc_utf8="י" gloss="genitive particle, of" language="Aramaic" group="50038"/>
+                </segment>
+                <segment id="916828" start_idx="112" end_idx="112" type="broken_text" rank="14" segment="." segment_utf8=".">
+                    <word part="2" trailer=" " start_idx="112" end_idx="112" cons="." voc="." cons_utf8="." voc_utf8="." language="Aramaic" group="50038"/>
+                </segment>
+                <segment id="916830" start_idx="114" end_idx="146" type="unmarked_text" rank="16" segment="&gt;RWM &gt;JL&gt;HN DNPJQ MN M&lt;JK HW&gt; JJR" segment_utf8="ארום אילאהן דנפיק מן מעיך הוא ייר">
+                    <word part="1" trailer=" " start_idx="114" end_idx="117" cons="&gt;RWM" voc="&gt;RWM" cons_utf8="ארום" voc_utf8="ארום" gloss="since, because" language="Aramaic" group="50039"/>
+                    <word part="1" trailer=" " start_idx="119" end_idx="124" cons="&gt;JL&gt;HN" voc="&gt;JL&gt;HN" cons_utf8="אילאהן" voc_utf8="אילאהן" gloss="except, unless" language="Aramaic" group="50040"/>
+                    <word part="1" trailer="" start_idx="126" end_idx="126" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="50041"/>
+                    <word part="1" trailer=" " start_idx="127" end_idx="130" cons="NPJQ" voc="NPJQ" cons_utf8="נפיק" voc_utf8="נפיק" gloss="to go out, to come out, to leave, to protrude, to appear, to rise, to descend, to issue, to be published, to spread, to turn into, to end up, to be consumed, to be similar, to be appropriate, to bring forth, to produce, to remove, to expel, to expend, to report, to be taken out" language="Aramaic" group="50041"/>
+                    <word part="1" trailer=" " start_idx="132" end_idx="133" cons="MN" voc="MN" cons_utf8="מן" voc_utf8="מן" gloss="from" language="Aramaic" group="50042"/>
+                    <word part="1" trailer=" " start_idx="135" end_idx="138" cons="M&lt;JK" voc="M&lt;JK" cons_utf8="מעיך" voc_utf8="מעיך" gloss="loins, belly" language="Aramaic" group="50043"/>
+                    <word part="1" trailer=" " start_idx="140" end_idx="142" cons="HW&gt;" voc="HW&gt;" cons_utf8="הוא" voc_utf8="הוא" gloss="he" language="Aramaic" group="50044"/>
+                    <word part="1" trailer="" start_idx="144" end_idx="146" cons="JJR" voc="JJR" cons_utf8="ייר" voc_utf8="ייר" gloss="to be heir, to inherit" language="Aramaic" group="50045"/>
+                </segment>
+                <segment id="916831" start_idx="147" end_idx="147" type="broken_text" rank="17" segment="." segment_utf8=".">
+                    <word part="2" trailer="" start_idx="147" end_idx="147" cons="." voc="." cons_utf8="." voc_utf8="." language="Aramaic" group="50045"/>
+                </segment>
+            </verse>
+        </chapter>
+    </book>
+</text>
