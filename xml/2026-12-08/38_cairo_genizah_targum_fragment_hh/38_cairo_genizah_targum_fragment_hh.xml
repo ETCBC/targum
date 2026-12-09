@@ -1,0 +1,94 @@
+<?xml version="1.0" ?>
+<text text="cairo_genizah_targum_fragment_hh" manuscript="cairo_genizah_targum_fragment_hh" view="diplomatic">
+    <book book="Exodus" id="2">
+        <chapter chapter="12">
+            <verse verse="1" line=".... MMRJH DH LWAWT MCH WLWAWT &gt;AHARON B.&gt;AR&lt;@H D.MIYRAJIM LM;JMAR" line_utf8=".... ממריה דה לוַות משׁה ולוַות אַהַרֹן בּאַרעָה דּמִצרַיִם למֵימַר">
+                <segment id="917841" start_idx="1" end_idx="4" type="broken_text" rank="1" segment="...." segment_utf8="....">
+                    <word part="1" trailer=" " start_idx="1" end_idx="4" cons="...." voc="...." cons_utf8="...." voc_utf8="...." language="Aramaic" group="55673"/>
+                </segment>
+                <segment id="917843" start_idx="6" end_idx="66" type="unmarked_text" rank="3" segment="MMRJH DH LWAWT MCH WLWAWT &gt;AHARON B.&gt;AR&lt;@H D.MIYRAJIM LM;JMAR" segment_utf8="ממריה דה לוַות משׁה ולוַות אַהַרֹן בּאַרעָה דּמִצרַיִם למֵימַר">
+                    <word part="1" trailer=" " start_idx="6" end_idx="10" cons="MMRJH" voc="MMRJH" cons_utf8="ממריה" voc_utf8="ממריה" gloss="speech" language="Aramaic" group="55674"/>
+                    <word part="1" trailer="" start_idx="12" end_idx="12" cons="D" voc="D" cons_utf8="ד" voc_utf8="ד" gloss="which, who" language="Aramaic" group="55675"/>
+                    <word part="1" trailer=" " start_idx="13" end_idx="13" cons="H" voc="H" cons_utf8="ה" voc_utf8="ה" gloss="which, who" language="Aramaic" group="55675"/>
+                    <word part="1" trailer=" " start_idx="15" end_idx="19" cons="LWWT" voc="LWAWT" cons_utf8="לוות" voc_utf8="לוַות" language="Aramaic" group="55676"/>
+                    <word part="1" trailer=" " start_idx="21" end_idx="23" cons="MCH" voc="MCH" cons_utf8="משׁה" voc_utf8="משׁה" language="Aramaic" group="55677"/>
+                    <word part="1" trailer="" start_idx="25" end_idx="25" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="55678"/>
+                    <word part="1" trailer=" " start_idx="26" end_idx="30" cons="LWWT" voc="LWAWT" cons_utf8="לוות" voc_utf8="לוַות" language="Aramaic" group="55678"/>
+                    <word part="1" trailer=" " start_idx="32" end_idx="38" cons="&gt;HRN" voc="&gt;AHARON" cons_utf8="אהרן" voc_utf8="אַהַרֹן" language="Aramaic" group="55679"/>
+                    <word part="1" trailer="" start_idx="40" end_idx="41" cons="B" voc="B." cons_utf8="ב" voc_utf8="בּ" gloss="with, in" language="Aramaic" group="55680"/>
+                    <word part="1" trailer="" start_idx="42" end_idx="43" cons="&gt;" voc="&gt;A" cons_utf8="א" voc_utf8="אַ" gloss="with, in" language="Aramaic" group="55680"/>
+                    <word part="1" trailer=" " start_idx="44" end_idx="47" cons="R&lt;H" voc="R&lt;@H" cons_utf8="רעה" voc_utf8="רעָה" gloss="Earth, ground, land" language="Aramaic" group="55680"/>
+                    <word part="1" trailer="" start_idx="49" end_idx="50" cons="D" voc="D." cons_utf8="ד" voc_utf8="דּ" gloss="genitive particle, of" language="Aramaic" group="55681"/>
+                    <word part="1" trailer=" " start_idx="51" end_idx="58" cons="MYRJM" voc="MIYRAJIM" cons_utf8="מצרים" voc_utf8="מִצרַיִם" gloss="genitive particle, of" language="Aramaic" group="55681"/>
+                    <word part="1" trailer="" start_idx="60" end_idx="60" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="55682"/>
+                    <word part="1" trailer="" start_idx="61" end_idx="66" cons="MJMR" voc="M;JMAR" cons_utf8="מימר" voc_utf8="מֵימַר" gloss="to say, command, speak" language="Aramaic" group="55682"/>
+                </segment>
+            </verse>
+            <verse verse="2" line="JARXAH H@DJN NJSAN LKWON R;&gt;C JARXIJN QADM;JJ HW.&gt; JITMAN;H LKWON LAMINJAJN R@&gt;C;J JARX;J CAT.@" line_utf8="יַרחַה הָדין ניסַן לכוֹן רֵאשׁ יַרחִין קַדמֵיי הוּא יִתמַנֵה לכוֹן לַמִניַין רָאשֵׁי יַרחֵי שַׁתָּ">
+                <segment id="917844" start_idx="1" end_idx="95" type="unmarked_text" rank="1" segment="JARXAH H@DJN NJSAN LKWON R;&gt;C JARXIJN QADM;JJ HW.&gt; JITMAN;H LKWON LAMINJAJN R@&gt;C;J JARX;J CAT.@" segment_utf8="יַרחַה הָדין ניסַן לכוֹן רֵאשׁ יַרחִין קַדמֵיי הוּא יִתמַנֵה לכוֹן לַמִניַין רָאשֵׁי יַרחֵי שַׁתָּ">
+                    <word part="1" trailer=" " start_idx="1" end_idx="6" cons="JRXH" voc="JARXAH" cons_utf8="ירחה" voc_utf8="יַרחַה" gloss="month" language="Aramaic" group="55693"/>
+                    <word part="1" trailer=" " start_idx="8" end_idx="12" cons="HDJN" voc="H@DJN" cons_utf8="הדין" voc_utf8="הָדין" gloss="palm leaf, this" language="Aramaic" group="55694"/>
+                    <word part="1" trailer="" start_idx="14" end_idx="14" cons="N" voc="N" cons_utf8="נ" voc_utf8="נ" gloss="Nisan" language="Aramaic" group="55695"/>
+                    <word part="1" trailer=" " start_idx="15" end_idx="18" cons="JSN" voc="JSAN" cons_utf8="יסן" voc_utf8="יסַן" gloss="Nisan" language="Aramaic" group="55695"/>
+                    <word part="1" trailer="" start_idx="20" end_idx="20" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="55696"/>
+                    <word part="1" trailer=" " start_idx="21" end_idx="24" cons="KWN" voc="KWON" cons_utf8="כון" voc_utf8="כוֹן" gloss="for, to" language="Aramaic" group="55696"/>
+                    <word part="1" trailer=" " start_idx="26" end_idx="29" cons="R&gt;C" voc="R;&gt;C" cons_utf8="ראשׁ" voc_utf8="רֵאשׁ" gloss="chief, head, top" language="Aramaic" group="55697"/>
+                    <word part="1" trailer=" " start_idx="31" end_idx="37" cons="JRXJN" voc="JARXIJN" cons_utf8="ירחין" voc_utf8="יַרחִין" gloss="month" language="Aramaic" group="55698"/>
+                    <word part="1" trailer=" " start_idx="39" end_idx="45" cons="QDMJJ" voc="QADM;JJ" cons_utf8="קדמיי" voc_utf8="קַדמֵיי" gloss="first" language="Aramaic" group="55699"/>
+                    <word part="1" trailer=" " start_idx="47" end_idx="50" cons="HW&gt;" voc="HW.&gt;" cons_utf8="הוא" voc_utf8="הוּא" gloss="he" language="Aramaic" group="55700"/>
+                    <word part="1" trailer=" " start_idx="52" end_idx="59" cons="JTMNH" voc="JITMAN;H" cons_utf8="יתמנה" voc_utf8="יִתמַנֵה" gloss="to count, to number, to be appointed" language="Aramaic" group="55701"/>
+                    <word part="1" trailer="" start_idx="61" end_idx="61" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="55702"/>
+                    <word part="1" trailer=" " start_idx="62" end_idx="65" cons="KWN" voc="KWON" cons_utf8="כון" voc_utf8="כוֹן" gloss="for, to" language="Aramaic" group="55702"/>
+                    <word part="1" trailer="" start_idx="67" end_idx="68" cons="L" voc="LA" cons_utf8="ל" voc_utf8="לַ" gloss="for, to" language="Aramaic" group="55703"/>
+                    <word part="1" trailer=" " start_idx="69" end_idx="75" cons="MNJJN" voc="MINJAJN" cons_utf8="מניין" voc_utf8="מִניַין" gloss="for, to" language="Aramaic" group="55703"/>
+                    <word part="1" trailer=" " start_idx="77" end_idx="82" cons="R&gt;CJ" voc="R@&gt;C;J" cons_utf8="ראשׁי" voc_utf8="רָאשֵׁי" gloss="chief, head, top" language="Aramaic" group="55704"/>
+                    <word part="1" trailer=" " start_idx="84" end_idx="89" cons="JRXJ" voc="JARX;J" cons_utf8="ירחי" voc_utf8="יַרחֵי" gloss="month" language="Aramaic" group="55705"/>
+                    <word part="1" trailer="" start_idx="91" end_idx="95" cons="CT" voc="CAT.@" cons_utf8="שׁת" voc_utf8="שַׁתָּ" gloss="year" language="Aramaic" group="55706"/>
+                </segment>
+            </verse>
+            <verse verse="3" line="MALIJLW. LBT &lt;AM K.NIJCT.@H D.IBN;J JICR@&gt;;L B&lt;ACR@H JWOMIJN LJARX@H H@D;JN NIJS@N WJISABW.N LHWON GBAR &gt;IJMR LB;JT &gt;BAH@T. &gt;IJMAR LK@L BAJJ.." line_utf8="מַלִילוּ לבת עַם כּנִישׁתָּה דִּבנֵי יִשׁרָאֵל בעַשׁרָה יוֹמִין ליַרחָה הָדֵין נִיסָן ויִסַבוּן להוֹן גבַר אִימר לבֵית אבַהָת. אִימַר לכָל בַיי..">
+                <segment id="917845" start_idx="1" end_idx="122" type="unmarked_text" rank="1" segment="MALIJLW. LBT &lt;AM K.NIJCT.@H D.IBN;J JICR@&gt;;L B&lt;ACR@H JWOMIJN LJARX@H H@D;JN NIJS@N WJISABW.N LHWON GBAR &gt;IJMR LB;JT &gt;BAH@T" segment_utf8="מַלִילוּ לבת עַם כּנִישׁתָּה דִּבנֵי יִשׁרָאֵל בעַשׁרָה יוֹמִין ליַרחָה הָדֵין נִיסָן ויִסַבוּן להוֹן גבַר אִימר לבֵית אבַהָת">
+                    <word part="1" trailer=" " start_idx="1" end_idx="8" cons="MLJLW" voc="MALIJLW." cons_utf8="מלילו" voc_utf8="מַלִילוּ" gloss="Dt: to speak, to be spoken" language="Aramaic" group="55721"/>
+                    <word part="1" trailer=" " start_idx="10" end_idx="12" cons="LBT" voc="LBT" cons_utf8="לבת" voc_utf8="לבת" language="Aramaic" group="55722"/>
+                    <word part="1" trailer=" " start_idx="14" end_idx="16" cons="&lt;M" voc="&lt;AM" cons_utf8="עם" voc_utf8="עַם" gloss="related group of people, people" language="Aramaic" group="55723"/>
+                    <word part="1" trailer=" " start_idx="18" end_idx="27" cons="KNJCTH" voc="K.NIJCT.@H" cons_utf8="כנישׁתה" voc_utf8="כּנִישׁתָּה" gloss="gathering, assembling" language="Aramaic" group="55724"/>
+                    <word part="1" trailer="" start_idx="29" end_idx="31" cons="D" voc="D.I" cons_utf8="ד" voc_utf8="דִּ" gloss="genitive particle, of" language="Aramaic" group="55725"/>
+                    <word part="1" trailer=" " start_idx="32" end_idx="35" cons="BNJ" voc="BN;J" cons_utf8="בני" voc_utf8="בנֵי" gloss="genitive particle, of" language="Aramaic" group="55725"/>
+                    <word part="1" trailer=" " start_idx="37" end_idx="44" cons="JCR&gt;L" voc="JICR@&gt;;L" cons_utf8="ישׁראל" voc_utf8="יִשׁרָאֵל" language="Aramaic" group="55726"/>
+                    <word part="1" trailer="" start_idx="46" end_idx="46" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="with, in" language="Aramaic" group="55727"/>
+                    <word part="1" trailer="" start_idx="47" end_idx="48" cons="&lt;" voc="&lt;A" cons_utf8="ע" voc_utf8="עַ" gloss="with, in" language="Aramaic" group="55727"/>
+                    <word part="1" trailer=" " start_idx="49" end_idx="52" cons="CRH" voc="CR@H" cons_utf8="שׁרה" voc_utf8="שׁרָה" gloss="erect, ten" language="Aramaic" group="55727"/>
+                    <word part="1" trailer=" " start_idx="54" end_idx="60" cons="JWMJN" voc="JWOMIJN" cons_utf8="יומין" voc_utf8="יוֹמִין" gloss="day" language="Aramaic" group="55728"/>
+                    <word part="1" trailer="" start_idx="62" end_idx="62" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="55729"/>
+                    <word part="1" trailer=" " start_idx="63" end_idx="68" cons="JRXH" voc="JARX@H" cons_utf8="ירחה" voc_utf8="יַרחָה" gloss="for, to" language="Aramaic" group="55729"/>
+                    <word part="1" trailer=" " start_idx="70" end_idx="75" cons="HDJN" voc="H@D;JN" cons_utf8="הדין" voc_utf8="הָדֵין" gloss="palm leaf, this" language="Aramaic" group="55730"/>
+                    <word part="1" trailer="" start_idx="77" end_idx="78" cons="N" voc="NI" cons_utf8="נ" voc_utf8="נִ" gloss="Nisan" language="Aramaic" group="55731"/>
+                    <word part="1" trailer=" " start_idx="79" end_idx="82" cons="JSN" voc="JS@N" cons_utf8="יסן" voc_utf8="יסָן" gloss="Nisan" language="Aramaic" group="55731"/>
+                    <word part="1" trailer="" start_idx="84" end_idx="84" cons="W" voc="W" cons_utf8="ו" voc_utf8="ו" gloss="also, and" language="Aramaic" group="55732"/>
+                    <word part="1" trailer=" " start_idx="85" end_idx="92" cons="JSBWN" voc="JISABW.N" cons_utf8="יסבון" voc_utf8="יִסַבוּן" gloss="also, and" language="Aramaic" group="55732"/>
+                    <word part="1" trailer="" start_idx="94" end_idx="94" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="55733"/>
+                    <word part="1" trailer=" " start_idx="95" end_idx="98" cons="HWN" voc="HWON" cons_utf8="הון" voc_utf8="הוֹן" gloss="for, to" language="Aramaic" group="55733"/>
+                    <word part="1" trailer=" " start_idx="100" end_idx="103" cons="GBR" voc="GBAR" cons_utf8="גבר" voc_utf8="גבַר" gloss="man, person, individual, one" language="Aramaic" group="55734"/>
+                    <word part="1" trailer=" " start_idx="105" end_idx="109" cons="&gt;JMR" voc="&gt;IJMR" cons_utf8="אימר" voc_utf8="אִימר" gloss="lamb" language="Aramaic" group="55735"/>
+                    <word part="1" trailer="" start_idx="111" end_idx="111" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="father" language="Aramaic" group="55736"/>
+                    <word part="1" trailer="" start_idx="112" end_idx="112" cons="B" voc="B" cons_utf8="ב" voc_utf8="ב" gloss="for, to" language="Aramaic" group="55736"/>
+                    <word part="1" trailer=" " start_idx="113" end_idx="115" cons="JT" voc=";JT" cons_utf8="ית" voc_utf8="ֵית" gloss="for, to" language="Aramaic" group="55736"/>
+                    <word part="1" trailer="" start_idx="117" end_idx="122" cons="&gt;BHT" voc="&gt;BAH@T" cons_utf8="אבהת" voc_utf8="אבַהָת" language="Aramaic" group="55737"/>
+                </segment>
+                <segment id="917846" start_idx="123" end_idx="123" type="broken_text" rank="2" segment="." segment_utf8=".">
+                    <word part="2" trailer=" " start_idx="123" end_idx="123" cons="." voc="." cons_utf8="." voc_utf8="." language="Aramaic" group="55737"/>
+                </segment>
+                <segment id="917848" start_idx="125" end_idx="140" type="unmarked_text" rank="4" segment="&gt;IJMAR LK@L BAJJ" segment_utf8="אִימַר לכָל בַיי">
+                    <word part="1" trailer=" " start_idx="125" end_idx="130" cons="&gt;JMR" voc="&gt;IJMAR" cons_utf8="אימר" voc_utf8="אִימַר" gloss="lamb" language="Aramaic" group="55738"/>
+                    <word part="1" trailer="" start_idx="132" end_idx="132" cons="L" voc="L" cons_utf8="ל" voc_utf8="ל" gloss="for, to" language="Aramaic" group="55739"/>
+                    <word part="1" trailer=" " start_idx="133" end_idx="135" cons="KL" voc="K@L" cons_utf8="כל" voc_utf8="כָל" gloss="impediment, all, every, as a postpositive with resumptive pronominal suffixes" language="Aramaic" group="55739"/>
+                    <word part="1" trailer="" start_idx="137" end_idx="138" cons="B" voc="BA" cons_utf8="ב" voc_utf8="בַ" gloss="building for dwelling, house, structure, place" language="Aramaic" group="55740"/>
+                    <word part="1" trailer="" start_idx="139" end_idx="140" cons="JJ" voc="JJ" cons_utf8="יי" voc_utf8="יי" gloss="building for dwelling, house, structure, place" language="Aramaic" group="55740"/>
+                </segment>
+                <segment id="917849" start_idx="141" end_idx="142" type="broken_text" rank="5" segment=".." segment_utf8="..">
+                    <word part="2" trailer="" start_idx="141" end_idx="142" cons=".." voc=".." cons_utf8=".." voc_utf8=".." language="Aramaic" group="55740"/>
+                </segment>
+            </verse>
+        </chapter>
+    </book>
+</text>

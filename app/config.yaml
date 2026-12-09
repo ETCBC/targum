@@ -22,20 +22,13 @@ provenanceSpec:
   moduleSpecs: []
   org: ETCBC
   repo: targum
-  version: '0.1'
+  version: '1.0'
   webBase: https://github.com/ETCBC/targum
   webHint: Show this on the website
   webLang: en
   webUrl: '{webBase}/tree/{branch}#<1>-<2>-<3>'
 typeDisplay:
-  lexeme:
-    features: lex lex0 lex_utf8 freq_lex rank_lex
-    lexOcc: word
-    template: '{lex}'
   segment:
     features: type start_idx end_idx
     template: '{type}'
-  word_group:
-    features: reading rank
-    template: '{g_voc}'
 writing: hbo

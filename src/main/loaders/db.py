@@ -14,6 +14,7 @@ except ImportError:
 
 
 class Database:
+
     def __init__(self, conn_str: str, min_size: int = 4, max_size: int = 20):
         self.conn_str = conn_str
         self.min_size = min_size
@@ -54,7 +55,6 @@ class Database:
 
     @contextmanager
     def get_connection(self) -> Generator[Connection, None, None]:
-        """Yields a connection from the pool."""
         if not self.pool:
             self.connect()
         with self.pool.connection() as conn:
@@ -62,7 +62,6 @@ class Database:
 
     @contextmanager
     def get_cursor(self) -> Generator[Cursor, None, None]:
-        """Yields a cursor from a pooled connection."""
         if not self.pool:
             self.connect()
         with self.pool.connection() as conn:
@@ -71,7 +70,6 @@ class Database:
 
     @contextmanager
     def transaction(self) -> Generator[Connection, None, None]:
-        """Yields a pooled connection wrapped in a transaction block."""
         if not self.pool:
             self.connect()
         with self.pool.connection() as conn:
